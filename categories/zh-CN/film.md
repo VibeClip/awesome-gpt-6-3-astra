@@ -1,6 +1,6 @@
 [← Awesome GPT-6.3 Astra](../../README.zh-CN.md#browse)
 
-# 影像与动画 · 19
+# 影像与动画 · 32
 
 | 项目 | GitHub | 类型 |
 | :--- | :--- | :--- |
@@ -127,6 +127,96 @@
 <sub><a href="https://x.com/edgarasben/status/2131551732341903463">@edgarasben</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131551683373154304/vid/avc1/1920x800/rUpFEyLuV61Izm9u.mp4">▶ 完整视频</a> · <a href="https://x.com/edgarasben/status/2131551732341903463">原帖</a> · <code>Code</code>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131619719321108480/vid/avc1/3840x2160/wKVcYaq-hSmIh6Qx.mp4"><img src="../../assets/previews/2131621136991650046.webp" width="100%" alt="骑龙的鹈鹕"></a><br>
+<b>骑龙的鹈鹕</b><br>
+<sub><a href="https://x.com/Mileson07/status/2131621136991650046">@Mileson07</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131619719321108480/vid/avc1/3840x2160/wKVcYaq-hSmIh6Qx.mp4">▶ 完整视频</a> · <a href="https://x.com/Mileson07/status/2131621136991650046">原帖</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4"><img src="../../assets/previews/2131550852582371648.webp" width="100%" alt="披风小猫的步态实验"></a><br>
+<b>披风小猫的步态实验</b><br>
+<sub><a href="https://x.com/leo114119/status/2131550852582371648">@leo114119</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4">▶ 完整视频</a> · <a href="https://x.com/leo114119/status/2131550852582371648">原帖</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131564898283081728/vid/avc1/1080x1350/giYfWl7l3a-TO6Vj.mp4"><img src="../../assets/previews/2131566922101842032.webp" width="100%" alt="秦始皇坐上摇摇车"></a><br>
+<b>秦始皇坐上摇摇车</b><br>
+<sub><a href="https://x.com/mind2one/status/2131566922101842032">@mind2one</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131564898283081728/vid/avc1/1080x1350/giYfWl7l3a-TO6Vj.mp4">▶ 完整视频</a> · <a href="https://x.com/mind2one/status/2131566922101842032">原帖</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131621475732033536/vid/avc1/1920x1080/3vuMXwRTp5A2KMz-.mp4"><img src="../../assets/previews/2131622404048957881.webp" width="100%" alt="Schematic 产品演示短片"></a><br>
+<b>Schematic 产品演示短片</b><br>
+<sub><a href="https://x.com/BethStachenfeld/status/2131622404048957881">@BethStachenfeld</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131621475732033536/vid/avc1/1920x1080/3vuMXwRTp5A2KMz-.mp4">▶ 完整视频</a> · <a href="https://x.com/BethStachenfeld/status/2131622404048957881">原帖</a> · <code>Product</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131504210739187712/vid/avc1/1920x1080/UIkfEqHQmv6k1CZL.mp4"><img src="../../assets/previews/2131504297292771449.webp" width="100%" alt="Hyperframe 首轮动画实验"></a><br>
+<b>Hyperframe 首轮动画实验</b><br>
+<sub><a href="https://x.com/tsyn18/status/2131504297292771449">@tsyn18</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131504210739187712/vid/avc1/1920x1080/UIkfEqHQmv6k1CZL.mp4">▶ 完整视频</a> · <a href="https://x.com/tsyn18/status/2131504297292771449">原帖</a> · <code>Hyperframe</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131583450968903680/vid/avc1/3840x2160/MUF5vWex3a_idN2r.mp4"><img src="../../assets/previews/2131623833605914732.webp" width="100%" alt="第一视角坠入黑洞"></a><br>
+<b>第一视角坠入黑洞</b><br>
+<sub><a href="https://x.com/FatFishAIWorld/status/2131623833605914732">@FatFishAIWorld</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131583450968903680/vid/avc1/3840x2160/MUF5vWex3a_idN2r.mp4">▶ 完整视频</a> · <a href="https://x.com/FatFishAIWorld/status/2131623833605914732">原帖</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131539323287932928/vid/avc1/1280x720/NLd2GiL9vk_J8lR6.mp4"><img src="../../assets/previews/2131541012703248596.webp" width="100%" alt="代码绘制日漫"></a><br>
+<b>代码绘制日漫</b><br>
+<sub><a href="https://x.com/chrysanthemumXX/status/2131541012703248596">@chrysanthemumXX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131539323287932928/vid/avc1/1280x720/NLd2GiL9vk_J8lR6.mp4">▶ 完整视频</a> · <a href="https://x.com/chrysanthemumXX/status/2131541012703248596">原帖</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131622912734171136/vid/avc1/1920x1080/FOMsUpXAdPfc_DwJ.mp4"><img src="../../assets/previews/2131623413311812087.webp" width="100%" alt="双角色卡通动画"></a><br>
+<b>双角色卡通动画</b><br>
+<sub><a href="https://x.com/dansanburu/status/2131623413311812087">@dansanburu</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131622912734171136/vid/avc1/1920x1080/FOMsUpXAdPfc_DwJ.mp4">▶ 完整视频</a> · <a href="https://x.com/dansanburu/status/2131623413311812087">原帖</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131538177127276544/vid/avc1/1080x1350/Gd9HFlRfJfYNSgtt.mp4"><img src="../../assets/previews/2131538199503880576.webp" width="100%" alt="作者为新书制作的预告片"></a><br>
+<b>作者为新书制作的预告片</b><br>
+<sub><a href="https://x.com/shields_pikes/status/2131538199503880576">@shields_pikes</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131538177127276544/vid/avc1/1080x1350/Gd9HFlRfJfYNSgtt.mp4">▶ 完整视频</a> · <a href="https://x.com/shields_pikes/status/2131538199503880576">原帖</a> · <code>Book</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567322465013760/vid/avc1/1920x1080/7lMoNeFnyZ2yi-98.mp4"><img src="../../assets/previews/2131567438164848922.webp" width="100%" alt="古装骑行穿过宫殿"></a><br>
+<b>古装骑行穿过宫殿</b><br>
+<sub><a href="https://x.com/NoraBestAI/status/2131567438164848922">@NoraBestAI</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567322465013760/vid/avc1/1920x1080/7lMoNeFnyZ2yi-98.mp4">▶ 完整视频</a> · <a href="https://x.com/NoraBestAI/status/2131567438164848922">原帖</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4"><img src="../../assets/previews/2131579293029597259.webp" width="100%" alt="C++ 渲染的 19 镜头短片"></a><br>
+<b>C++ 渲染的 19 镜头短片</b><br>
+<sub><a href="https://x.com/studio_yebisu/status/2131579293029597259">@studio_yebisu</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4">▶ 完整视频</a> · <a href="https://x.com/studio_yebisu/status/2131579293029597259">原帖</a> · <code>C++</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567881817108480/vid/avc1/2160x1080/wPca4lEfsvlMrIKd.mp4"><img src="../../assets/previews/2131567982744903925.webp" width="100%" alt="不限主题的实验动画"></a><br>
+<b>不限主题的实验动画</b><br>
+<sub><a href="https://x.com/bdmarotta/status/2131567982744903925">@bdmarotta</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567881817108480/vid/avc1/2160x1080/wPca4lEfsvlMrIKd.mp4">▶ 完整视频</a> · <a href="https://x.com/bdmarotta/status/2131567982744903925">原帖</a> · <code>Motion</code>
+<details><summary>📝 Prompt</summary>make an experimental animation. your choice on content. just show me the wildest and most interesting limits of what you can do</details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131553657560715264/vid/avc1/1920x1080/jcRs1jV4Fig0n4DI.mp4"><img src="../../assets/previews/2131553749780906293.webp" width="100%" alt="沙画演绎美国 250 年历史"></a><br>
+<b>沙画演绎美国 250 年历史</b><br>
+<sub><a href="https://x.com/Michaelzsguo/status/2131553749780906293">@Michaelzsguo</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131553657560715264/vid/avc1/1920x1080/jcRs1jV4Fig0n4DI.mp4">▶ 完整视频</a> · <a href="https://x.com/Michaelzsguo/status/2131553749780906293">原帖</a> · <code>Code</code>
+</td>
+<td colspan="2"></td>
 </tr>
 </table>
 

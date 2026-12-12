@@ -1,4 +1,4 @@
-<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="https://github.com/VibeClip/awesome-gpt-6-3-astra/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/VibeClip/awesome-gpt-6-3-astra?style=flat"></a> <img alt="Cases" src="https://img.shields.io/badge/cases-67-18786f"></p>
+<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="https://github.com/VibeClip/awesome-gpt-6-3-astra/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/VibeClip/awesome-gpt-6-3-astra?style=flat"></a> <img alt="Cases" src="https://img.shields.io/badge/cases-110-18786f"></p>
 
 ![GPT-6.3 Astra](assets/cover.svg)
 
@@ -10,7 +10,7 @@
 
 VibeClip collects GPT-6.3 Astra creations, benchmarks and API applications. Click a preview to watch the full clip or open the post for the creator’s process.
 
-**67 cases** · X × 57 · GitHub × 10 · [Editor’s picks](#featured) · [Projects on GitHub](#github-projects)
+**110 cases** · X × 100 · GitHub × 10 · [Editor’s picks](#featured) · [Projects on GitHub](#github-projects)
 
 <a id="browse"></a>
 
@@ -18,18 +18,38 @@ VibeClip collects GPT-6.3 Astra creations, benchmarks and API applications. Clic
 
 | Browse by category | X | GitHub | Σ | Explore |
 | :--- | ---: | ---: | ---: | :--- |
-| [3D & architecture](#worlds) | 12 | 2 | **14** | [Explore →](categories/en/worlds.md) |
-| [Games & simulation](#play) | 14 | 1 | **15** | [Explore →](categories/en/play.md) |
-| [Film & motion](#film) | 18 | 1 | **19** | [Explore →](categories/en/film.md) |
-| [Web & design](#web) | 2 | 2 | **4** | [Explore →](categories/en/web.md) |
-| [Music & sound](#music) | 8 | 1 | **9** | [Explore →](categories/en/music.md) |
-| [Tools & analysis](#tools) | 3 | 3 | **6** | [Explore →](categories/en/tools.md) |
+| [3D & architecture](#worlds) | 22 | 2 | **24** | [Explore →](categories/en/worlds.md) |
+| [Games & simulation](#play) | 23 | 1 | **24** | [Explore →](categories/en/play.md) |
+| [Film & motion](#film) | 31 | 1 | **32** | [Explore →](categories/en/film.md) |
+| [Web & design](#web) | 5 | 2 | **7** | [Explore →](categories/en/web.md) |
+| [Music & sound](#music) | 12 | 1 | **13** | [Explore →](categories/en/music.md) |
+| [Tools & analysis](#tools) | 7 | 3 | **10** | [Explore →](categories/en/tools.md) |
 
 <a id="featured"></a>
 
 ## Editor’s picks
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4"><img src="assets/previews/2131479165413245259.webp" width="100%" alt="Chongqing in a twistable cube"></a><br>
+<b>Chongqing in a twistable cube</b><br>
+<sub><a href="https://x.com/mylifcc/status/2131479165413245259">@mylifcc</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4">▶ Full video</a> · <a href="https://x.com/mylifcc/status/2131479165413245259">Post</a> · <code>Puzzle</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4"><img src="assets/previews/2131550852582371648.webp" width="100%" alt="A kitten walks in a fluttering cape"></a><br>
+<b>A kitten walks in a fluttering cape</b><br>
+<sub><a href="https://x.com/leo114119/status/2131550852582371648">@leo114119</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4">▶ Full video</a> · <a href="https://x.com/leo114119/status/2131550852582371648">Post</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4"><img src="assets/previews/2131507992092971384.webp" width="100%" alt="Porto’s Livraria Lello"></a><br>
+<b>Porto’s Livraria Lello</b><br>
+<sub><a href="https://x.com/janstevens/status/2131507992092971384">@janstevens</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4">▶ Full video</a> · <a href="https://x.com/janstevens/status/2131507992092971384">Post</a> · <code>Blender</code>
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4"><img src="assets/previews/2131470229683548483.gif" width="100%" alt="Sutro Baths in Blender"></a><br>
@@ -92,7 +112,7 @@ VibeClip collects GPT-6.3 Astra creations, benchmarks and API applications. Clic
 
 <a id="worlds"></a>
 
-## [3D & architecture · 14](categories/en/worlds.md)
+## [3D & architecture · 24](categories/en/worlds.md)
 
 <table>
 <tr>
@@ -175,13 +195,82 @@ VibeClip collects GPT-6.3 Astra creations, benchmarks and API applications. Clic
 <a href="https://video.twimg.com/amplify_video/2131614764598276096/vid/avc1/1920x1080/wAM7J4zoJBWDDAdy.mp4">▶ Full video</a> · <a href="https://x.com/mxllkm/status/2131614893031961028">Post</a> · <code>Three.js</code>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131610077198983168/vid/avc1/1344x640/Kr09eKd_7fk3s2Sn.mp4"><img src="assets/previews/2131610157524107356.webp" width="100%" alt="A nozzle opens from blue to gold"></a><br>
+<b>A nozzle opens from blue to gold</b><br>
+<sub><a href="https://x.com/roughneckactual/status/2131610157524107356">@roughneckactual</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131610077198983168/vid/avc1/1344x640/Kr09eKd_7fk3s2Sn.mp4">▶ Full video</a> · <a href="https://x.com/roughneckactual/status/2131610157524107356">Post</a> · <code>3D</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131578866322075648/vid/avc1/720x1280/7dX_Pjl2itoi8C1O.mp4"><img src="assets/previews/2131578988732822011.webp" width="100%" alt="Three.js animation study"></a><br>
+<b>Three.js animation study</b><br>
+<sub><a href="https://x.com/teknoding/status/2131578988732822011">@teknoding</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131578866322075648/vid/avc1/720x1280/7dX_Pjl2itoi8C1O.mp4">▶ Full video</a> · <a href="https://x.com/teknoding/status/2131578988732822011">Post</a> · <code>Three.js</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131517949068668928/vid/avc1/1920x816/Jh5Bo0infPYxckF-.mp4"><img src="assets/previews/2131518901649637638.webp" width="100%" alt="Portal city rendered in the cloud"></a><br>
+<b>Portal city rendered in the cloud</b><br>
+<sub><a href="https://x.com/startvoyager/status/2131518901649637638">@startvoyager</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131517949068668928/vid/avc1/1920x816/Jh5Bo0infPYxckF-.mp4">▶ Full video</a> · <a href="https://x.com/startvoyager/status/2131518901649637638">Post</a> · <code>Blender+Voyager</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131537004789895168/vid/avc1/1440x1080/HAWQVhpBpF39tQHI.mp4"><img src="assets/previews/2131537082774700214.webp" width="100%" alt="A city built with Higgsfield"></a><br>
+<b>A city built with Higgsfield</b><br>
+<sub><a href="https://x.com/higgsfield_ai/status/2131537082774700214">@higgsfield_ai</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131537004789895168/vid/avc1/1440x1080/HAWQVhpBpF39tQHI.mp4">▶ Full video</a> · <a href="https://x.com/higgsfield_ai/status/2131537082774700214">Post</a> · <code>Higgsfield+GPT</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4"><img src="assets/previews/2131507992092971384.webp" width="100%" alt="Porto’s Livraria Lello"></a><br>
+<b>Porto’s Livraria Lello</b><br>
+<sub><a href="https://x.com/janstevens/status/2131507992092971384">@janstevens</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4">▶ Full video</a> · <a href="https://x.com/janstevens/status/2131507992092971384">Post</a> · <code>Blender</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131564764715499520/vid/avc1/1920x1080/etlmBbqOe0eiRv0s.mp4"><img src="assets/previews/2131565486416752714.webp" width="100%" alt="A rocket landing at sea"></a><br>
+<b>A rocket landing at sea</b><br>
+<sub><a href="https://x.com/xiaomovps/status/2131565486416752714">@xiaomovps</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131564764715499520/vid/avc1/1920x1080/etlmBbqOe0eiRv0s.mp4">▶ Full video</a> · <a href="https://x.com/xiaomovps/status/2131565486416752714">Post</a> · <code>Simulation</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131618392230756352/vid/avc1/3840x2160/nNoSIEFWnOOk6Mhw.mp4"><img src="assets/previews/2131618510321385852.webp" width="100%" alt="Morant’s Curve in Banff"></a><br>
+<b>Morant’s Curve in Banff</b><br>
+<sub><a href="https://x.com/tokifyi/status/2131618510321385852">@tokifyi</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131618392230756352/vid/avc1/3840x2160/nNoSIEFWnOOk6Mhw.mp4">▶ Full video</a> · <a href="https://x.com/tokifyi/status/2131618510321385852">Post</a> · <code>3D</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131524111059046400/vid/avc1/1920x1080/bDf91QIbq6fczcMk.mp4"><img src="assets/previews/2131524265325608977.webp" width="100%" alt="Pirate ship and flag motion"></a><br>
+<b>Pirate ship and flag motion</b><br>
+<sub><a href="https://x.com/datathot/status/2131524265325608977">@datathot</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131524111059046400/vid/avc1/1920x1080/bDf91QIbq6fczcMk.mp4">▶ Full video</a> · <a href="https://x.com/datathot/status/2131524265325608977">Post</a> · <code>Benchmark</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131610677328666626/vid/avc1/1920x816/Egv1jPlSiQ0zjFPy.mp4"><img src="assets/previews/2131610725328293969.webp" width="100%" alt="Papercraft in Three.js"></a><br>
+<b>Papercraft in Three.js</b><br>
+<sub><a href="https://x.com/JIN21685260/status/2131610725328293969">@JIN21685260</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131610677328666626/vid/avc1/1920x816/Egv1jPlSiQ0zjFPy.mp4">▶ Full video</a> · <a href="https://x.com/JIN21685260/status/2131610725328293969">Post</a> · <code>Three.js+Images</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131568497159462912/vid/avc1/1280x720/Hxq-Q1bMSKfIab80.mp4"><img src="assets/previews/2131568529304633470.webp" width="100%" alt="Itsukushima Shrine"></a><br>
+<b>Itsukushima Shrine</b><br>
+<sub><a href="https://x.com/Ayu_AI_0912/status/2131568529304633470">@Ayu_AI_0912</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131568497159462912/vid/avc1/1280x720/Hxq-Q1bMSKfIab80.mp4">▶ Full video</a> · <a href="https://x.com/Ayu_AI_0912/status/2131568529304633470">Post</a> · <code>Blender</code>
+</td>
+<td colspan="2"></td>
+</tr>
 </table>
 
 [↑ Browse by category](#browse) · [Explore →](categories/en/worlds.md)
 
 <a id="play"></a>
 
-## [Games & simulation · 15](categories/en/play.md)
+## [Games & simulation · 24](categories/en/play.md)
 
 <table>
 <tr>
@@ -278,6 +367,66 @@ VibeClip collects GPT-6.3 Astra creations, benchmarks and API applications. Clic
 <sub><a href="https://x.com/meow2149/status/2131490628240625900">@meow2149</a> · 2026-12-11</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131487276123533312/vid/avc1/2940x1734/V1DskU-ipqO7n_q9.mp4">▶ Full video</a> · <a href="https://x.com/meow2149/status/2131490628240625900">Post</a> · <code>3D</code>
 </td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131549678298664960/vid/avc1/1080x1350/Zen5zqoHoZppV1bM.mp4"><img src="assets/previews/2131549890820071752.webp" width="100%" alt="A game in space"></a><br>
+<b>A game in space</b><br>
+<sub><a href="https://x.com/NoirOneX/status/2131549890820071752">@NoirOneX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131549678298664960/vid/avc1/1080x1350/Zen5zqoHoZppV1bM.mp4">▶ Full video</a> · <a href="https://x.com/NoirOneX/status/2131549890820071752">Post</a> · <code>Space</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131620339994038272/vid/avc1/1280x720/cWFcyDX8yr59EoDl.mp4"><img src="assets/previews/2131622002322465207.webp" width="100%" alt="An eight-hour MMO prototype"></a><br>
+<b>An eight-hour MMO prototype</b><br>
+<sub><a href="https://x.com/Emilianooo/status/2131622002322465207">@Emilianooo</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131620339994038272/vid/avc1/1280x720/cWFcyDX8yr59EoDl.mp4">▶ Full video</a> · <a href="https://x.com/Emilianooo/status/2131622002322465207">Post</a> · <code>MMO</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131619916104994816/vid/avc1/1180x720/6kSsd0ILtlyiXlfJ.mp4"><img src="assets/previews/2131620602406715506.webp" width="100%" alt="Broadcast-style tennis game"></a><br>
+<b>Broadcast-style tennis game</b><br>
+<sub><a href="https://x.com/Ahussain4/status/2131620602406715506">@Ahussain4</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131619916104994816/vid/avc1/1180x720/6kSsd0ILtlyiXlfJ.mp4">▶ Full video</a> · <a href="https://x.com/Ahussain4/status/2131620602406715506">Post</a> · <code>Sports</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131565564967477248/vid/avc1/1080x1080/U7gMKC_Ca119J4cR.mp4"><img src="assets/previews/2131565664620212403.webp" width="100%" alt="Catch the flying hands"></a><br>
+<b>Catch the flying hands</b><br>
+<sub><a href="https://x.com/derekshreds/status/2131565664620212403">@derekshreds</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131565564967477248/vid/avc1/1080x1080/U7gMKC_Ca119J4cR.mp4">▶ Full video</a> · <a href="https://x.com/derekshreds/status/2131565664620212403">Post</a> · <code>Arcade</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4"><img src="assets/previews/2131479165413245259.webp" width="100%" alt="Chongqing in a twistable cube"></a><br>
+<b>Chongqing in a twistable cube</b><br>
+<sub><a href="https://x.com/mylifcc/status/2131479165413245259">@mylifcc</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4">▶ Full video</a> · <a href="https://x.com/mylifcc/status/2131479165413245259">Post</a> · <code>Puzzle</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4"><img src="assets/previews/2131474253505573013.webp" width="100%" alt="Aftershock · destruction physics"></a><br>
+<b>Aftershock · destruction physics</b><br>
+<sub><a href="https://x.com/mattshumer_/status/2131474253505573013">@mattshumer_</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4">▶ Full video</a> · <a href="https://x.com/mattshumer_/status/2131474253505573013">Post</a> · <code>Physics</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131606050034139137/vid/avc1/1624x1080/5ch8SYirmC1clutL.mp4"><img src="assets/previews/2131606697664000172.webp" width="100%" alt="Candy racing from a reference image"></a><br>
+<b>Candy racing from a reference image</b><br>
+<sub><a href="https://x.com/akokoi1/status/2131606697664000172">@akokoi1</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131606050034139137/vid/avc1/1624x1080/5ch8SYirmC1clutL.mp4">▶ Full video</a> · <a href="https://x.com/akokoi1/status/2131606697664000172">Post</a> · <code>3D</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131559140782649344/vid/avc1/1920x1080/DkId95rNQr3DCiaW.mp4"><img src="assets/previews/2131559216179769812.webp" width="100%" alt="First playable racing prototype"></a><br>
+<b>First playable racing prototype</b><br>
+<sub><a href="https://x.com/Famingg1/status/2131559216179769812">@Famingg1</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131559140782649344/vid/avc1/1920x1080/DkId95rNQr3DCiaW.mp4">▶ Full video</a> · <a href="https://x.com/Famingg1/status/2131559216179769812">Post</a> · <code>Racing</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131576394237030400/vid/avc1/2340x1494/rSWjgqBUCwtkNugB.mp4"><img src="assets/previews/2131577916769362210.webp" width="100%" alt="Seaplane takeoff and landing"></a><br>
+<b>Seaplane takeoff and landing</b><br>
+<sub><a href="https://x.com/qingzhoucloud/status/2131577916769362210">@qingzhoucloud</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131576394237030400/vid/avc1/2340x1494/rSWjgqBUCwtkNugB.mp4">▶ Full video</a> · <a href="https://x.com/qingzhoucloud/status/2131577916769362210">Post</a> · <code>Simulation</code>
+</td>
 <td colspan="1"></td>
 </tr>
 </table>
@@ -286,7 +435,7 @@ VibeClip collects GPT-6.3 Astra creations, benchmarks and API applications. Clic
 
 <a id="film"></a>
 
-## [Film & motion · 19](categories/en/film.md)
+## [Film & motion · 32](categories/en/film.md)
 
 <table>
 <tr>
@@ -410,13 +559,103 @@ VibeClip collects GPT-6.3 Astra creations, benchmarks and API applications. Clic
 <a href="https://video.twimg.com/amplify_video/2131551683373154304/vid/avc1/1920x800/rUpFEyLuV61Izm9u.mp4">▶ Full video</a> · <a href="https://x.com/edgarasben/status/2131551732341903463">Post</a> · <code>Code</code>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131619719321108480/vid/avc1/3840x2160/wKVcYaq-hSmIh6Qx.mp4"><img src="assets/previews/2131621136991650046.webp" width="100%" alt="Pelican on a dragon"></a><br>
+<b>Pelican on a dragon</b><br>
+<sub><a href="https://x.com/Mileson07/status/2131621136991650046">@Mileson07</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131619719321108480/vid/avc1/3840x2160/wKVcYaq-hSmIh6Qx.mp4">▶ Full video</a> · <a href="https://x.com/Mileson07/status/2131621136991650046">Post</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4"><img src="assets/previews/2131550852582371648.webp" width="100%" alt="A kitten walks in a fluttering cape"></a><br>
+<b>A kitten walks in a fluttering cape</b><br>
+<sub><a href="https://x.com/leo114119/status/2131550852582371648">@leo114119</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4">▶ Full video</a> · <a href="https://x.com/leo114119/status/2131550852582371648">Post</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131564898283081728/vid/avc1/1080x1350/giYfWl7l3a-TO6Vj.mp4"><img src="assets/previews/2131566922101842032.webp" width="100%" alt="An emperor on a kiddie ride"></a><br>
+<b>An emperor on a kiddie ride</b><br>
+<sub><a href="https://x.com/mind2one/status/2131566922101842032">@mind2one</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131564898283081728/vid/avc1/1080x1350/giYfWl7l3a-TO6Vj.mp4">▶ Full video</a> · <a href="https://x.com/mind2one/status/2131566922101842032">Post</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131621475732033536/vid/avc1/1920x1080/3vuMXwRTp5A2KMz-.mp4"><img src="assets/previews/2131622404048957881.webp" width="100%" alt="Schematic product clip"></a><br>
+<b>Schematic product clip</b><br>
+<sub><a href="https://x.com/BethStachenfeld/status/2131622404048957881">@BethStachenfeld</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131621475732033536/vid/avc1/1920x1080/3vuMXwRTp5A2KMz-.mp4">▶ Full video</a> · <a href="https://x.com/BethStachenfeld/status/2131622404048957881">Post</a> · <code>Product</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131504210739187712/vid/avc1/1920x1080/UIkfEqHQmv6k1CZL.mp4"><img src="assets/previews/2131504297292771449.webp" width="100%" alt="A first pass with Hyperframe"></a><br>
+<b>A first pass with Hyperframe</b><br>
+<sub><a href="https://x.com/tsyn18/status/2131504297292771449">@tsyn18</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131504210739187712/vid/avc1/1920x1080/UIkfEqHQmv6k1CZL.mp4">▶ Full video</a> · <a href="https://x.com/tsyn18/status/2131504297292771449">Post</a> · <code>Hyperframe</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131583450968903680/vid/avc1/3840x2160/MUF5vWex3a_idN2r.mp4"><img src="assets/previews/2131623833605914732.webp" width="100%" alt="Falling into a black hole"></a><br>
+<b>Falling into a black hole</b><br>
+<sub><a href="https://x.com/FatFishAIWorld/status/2131623833605914732">@FatFishAIWorld</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131583450968903680/vid/avc1/3840x2160/MUF5vWex3a_idN2r.mp4">▶ Full video</a> · <a href="https://x.com/FatFishAIWorld/status/2131623833605914732">Post</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131539323287932928/vid/avc1/1280x720/NLd2GiL9vk_J8lR6.mp4"><img src="assets/previews/2131541012703248596.webp" width="100%" alt="Anime drawn with code"></a><br>
+<b>Anime drawn with code</b><br>
+<sub><a href="https://x.com/chrysanthemumXX/status/2131541012703248596">@chrysanthemumXX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131539323287932928/vid/avc1/1280x720/NLd2GiL9vk_J8lR6.mp4">▶ Full video</a> · <a href="https://x.com/chrysanthemumXX/status/2131541012703248596">Post</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131622912734171136/vid/avc1/1920x1080/FOMsUpXAdPfc_DwJ.mp4"><img src="assets/previews/2131623413311812087.webp" width="100%" alt="A cartoon duo"></a><br>
+<b>A cartoon duo</b><br>
+<sub><a href="https://x.com/dansanburu/status/2131623413311812087">@dansanburu</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131622912734171136/vid/avc1/1920x1080/FOMsUpXAdPfc_DwJ.mp4">▶ Full video</a> · <a href="https://x.com/dansanburu/status/2131623413311812087">Post</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131538177127276544/vid/avc1/1080x1350/Gd9HFlRfJfYNSgtt.mp4"><img src="assets/previews/2131538199503880576.webp" width="100%" alt="An author’s book trailer"></a><br>
+<b>An author’s book trailer</b><br>
+<sub><a href="https://x.com/shields_pikes/status/2131538199503880576">@shields_pikes</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131538177127276544/vid/avc1/1080x1350/Gd9HFlRfJfYNSgtt.mp4">▶ Full video</a> · <a href="https://x.com/shields_pikes/status/2131538199503880576">Post</a> · <code>Book</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567322465013760/vid/avc1/1920x1080/7lMoNeFnyZ2yi-98.mp4"><img src="assets/previews/2131567438164848922.webp" width="100%" alt="Cycling through a palace"></a><br>
+<b>Cycling through a palace</b><br>
+<sub><a href="https://x.com/NoraBestAI/status/2131567438164848922">@NoraBestAI</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567322465013760/vid/avc1/1920x1080/7lMoNeFnyZ2yi-98.mp4">▶ Full video</a> · <a href="https://x.com/NoraBestAI/status/2131567438164848922">Post</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4"><img src="assets/previews/2131579293029597259.webp" width="100%" alt="A 19-shot film in C++"></a><br>
+<b>A 19-shot film in C++</b><br>
+<sub><a href="https://x.com/studio_yebisu/status/2131579293029597259">@studio_yebisu</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4">▶ Full video</a> · <a href="https://x.com/studio_yebisu/status/2131579293029597259">Post</a> · <code>C++</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567881817108480/vid/avc1/2160x1080/wPca4lEfsvlMrIKd.mp4"><img src="assets/previews/2131567982744903925.webp" width="100%" alt="An open-ended animation prompt"></a><br>
+<b>An open-ended animation prompt</b><br>
+<sub><a href="https://x.com/bdmarotta/status/2131567982744903925">@bdmarotta</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567881817108480/vid/avc1/2160x1080/wPca4lEfsvlMrIKd.mp4">▶ Full video</a> · <a href="https://x.com/bdmarotta/status/2131567982744903925">Post</a> · <code>Motion</code>
+<details><summary>📝 Prompt</summary>make an experimental animation. your choice on content. just show me the wildest and most interesting limits of what you can do</details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131553657560715264/vid/avc1/1920x1080/jcRs1jV4Fig0n4DI.mp4"><img src="assets/previews/2131553749780906293.webp" width="100%" alt="250 years of US history in sand"></a><br>
+<b>250 years of US history in sand</b><br>
+<sub><a href="https://x.com/Michaelzsguo/status/2131553749780906293">@Michaelzsguo</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131553657560715264/vid/avc1/1920x1080/jcRs1jV4Fig0n4DI.mp4">▶ Full video</a> · <a href="https://x.com/Michaelzsguo/status/2131553749780906293">Post</a> · <code>Code</code>
+</td>
+<td colspan="2"></td>
+</tr>
 </table>
 
 [↑ Browse by category](#browse) · [Explore →](categories/en/film.md)
 
 <a id="web"></a>
 
-## [Web & design · 4](categories/en/web.md)
+## [Web & design · 7](categories/en/web.md)
 
 <table>
 <tr>
@@ -432,6 +671,26 @@ VibeClip collects GPT-6.3 Astra creations, benchmarks and API applications. Clic
 <sub><a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631">@AYUSHKUMAR82274</a> · 2026-12-11</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131510446377295872/vid/avc1/2202x1080/19Dpchu6oj_R4Hkg.mp4">▶ Full video</a> · <a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631">Post</a> · <code>UI</code>
 </td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131619615864401920/vid/avc1/1320x2868/mJzDrRig_5NVKr3c.mp4"><img src="assets/previews/2131619679534010583.webp" width="100%" alt="App onboarding flow"></a><br>
+<b>App onboarding flow</b><br>
+<sub><a href="https://x.com/turingou/status/2131619679534010583">@turingou</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131619615864401920/vid/avc1/1320x2868/mJzDrRig_5NVKr3c.mp4">▶ Full video</a> · <a href="https://x.com/turingou/status/2131619679534010583">Post</a> · <code>UI</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131591070907785217/vid/avc1/1528x1474/oWoTCc6wYbPUhBW9.mp4"><img src="assets/previews/2131591495086186769.webp" width="100%" alt="A lava lamp in one HTML file"></a><br>
+<b>A lava lamp in one HTML file</b><br>
+<sub><a href="https://x.com/Ashishx29/status/2131591495086186769">@Ashishx29</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131591070907785217/vid/avc1/1528x1474/oWoTCc6wYbPUhBW9.mp4">▶ Full video</a> · <a href="https://x.com/Ashishx29/status/2131591495086186769">Post</a> · <code>HTML</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2130972709987504128/vid/avc1/1600x1080/k7cXWCYvVaY8k5Rj.mp4"><img src="assets/previews/2131550243976298762.webp" width="100%" alt="A website’s opening screen"></a><br>
+<b>A website’s opening screen</b><br>
+<sub><a href="https://x.com/heyyashd/status/2131550243976298762">@heyyashd</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2130972709987504128/vid/avc1/1600x1080/k7cXWCYvVaY8k5Rj.mp4">▶ Full video</a> · <a href="https://x.com/heyyashd/status/2131550243976298762">Post</a> · <code>UI</code>
+</td>
 <td colspan="1"></td>
 </tr>
 </table>
@@ -440,7 +699,7 @@ VibeClip collects GPT-6.3 Astra creations, benchmarks and API applications. Clic
 
 <a id="music"></a>
 
-## [Music & sound · 9](categories/en/music.md)
+## [Music & sound · 13](categories/en/music.md)
 
 <table>
 <tr>
@@ -497,7 +756,32 @@ VibeClip collects GPT-6.3 Astra creations, benchmarks and API applications. Clic
 <sub><a href="https://x.com/MrTacticalX/status/2131573789582631280">@MrTacticalX</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131573014202335233/vid/avc1/1080x1350/791JYwaqENDcu9cl.mp4">▶ Full video</a> · <a href="https://x.com/MrTacticalX/status/2131573789582631280">Post</a> · <code>Blender</code>
 </td>
-<td colspan="1"></td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131522319260819456/vid/avc1/3840x2160/F8JNaTR82KtX6FY_.mp4"><img src="assets/previews/2131522474248642570.webp" width="100%" alt="Dubstep in one prompt"></a><br>
+<b>Dubstep in one prompt</b><br>
+<sub><a href="https://x.com/julianallchin/status/2131522474248642570">@julianallchin</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131522319260819456/vid/avc1/3840x2160/F8JNaTR82KtX6FY_.mp4">▶ Full video</a> · <a href="https://x.com/julianallchin/status/2131522474248642570">Post</a> · <code>Audio</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131524483324256256/vid/avc1/3840x2160/2rApxVlJK0GhXU2Y.mp4"><img src="assets/previews/2131525452095230302.webp" width="100%" alt="Remixing Christmas songs with Suno"></a><br>
+<b>Remixing Christmas songs with Suno</b><br>
+<sub><a href="https://x.com/minchoi/status/2131525452095230302">@minchoi</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131524483324256256/vid/avc1/3840x2160/2rApxVlJK0GhXU2Y.mp4">▶ Full video</a> · <a href="https://x.com/minchoi/status/2131525452095230302">Post</a> · <code>Suno+GPT</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567027060174848/vid/avc1/1920x1080/W8TJ2EIxVj7lyVoI.mp4"><img src="assets/previews/2131567149768741157.webp" width="100%" alt="Waves, gulls and bells synthesized in code"></a><br>
+<b>Waves, gulls and bells synthesized in code</b><br>
+<sub><a href="https://x.com/GodanLeeX/status/2131567149768741157">@GodanLeeX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567027060174848/vid/avc1/1920x1080/W8TJ2EIxVj7lyVoI.mp4">▶ Full video</a> · <a href="https://x.com/GodanLeeX/status/2131567149768741157">Post</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131605743451435008/vid/avc1/1920x1080/7BUjTG7dPzX4ZClI.mp4"><img src="assets/previews/2131606258474188871.webp" width="100%" alt="A chain reaction timed to music"></a><br>
+<b>A chain reaction timed to music</b><br>
+<sub><a href="https://x.com/midori_tatsuta/status/2131606258474188871">@midori_tatsuta</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131605743451435008/vid/avc1/1920x1080/7BUjTG7dPzX4ZClI.mp4">▶ Full video</a> · <a href="https://x.com/midori_tatsuta/status/2131606258474188871">Post</a> · <code>Three.js</code>
+</td>
 </tr>
 </table>
 
@@ -505,7 +789,7 @@ VibeClip collects GPT-6.3 Astra creations, benchmarks and API applications. Clic
 
 <a id="tools"></a>
 
-## [Tools & analysis · 6](categories/en/tools.md)
+## [Tools & analysis · 10](categories/en/tools.md)
 
 <table>
 <tr>
@@ -527,6 +811,35 @@ VibeClip collects GPT-6.3 Astra creations, benchmarks and API applications. Clic
 <sub><a href="https://x.com/Oceanswave/status/2131572876230918421">@Oceanswave</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131572582583238656/vid/avc1/1920x1080/pU4zraY4KAtq6rEl.mp4">▶ Full video</a> · <a href="https://x.com/Oceanswave/status/2131572876230918421">Post</a> · <code>Video</code>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131572651424632832/vid/avc1/1080x1920/OatZcSgZBqyVkAbY.mp4"><img src="assets/previews/2131572850314342853.webp" width="100%" alt="Counting exercise reps per person on video"></a><br>
+<b>Counting exercise reps per person on video</b><br>
+<sub><a href="https://x.com/LeoTohyama/status/2131572850314342853">@LeoTohyama</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131572651424632832/vid/avc1/1080x1920/OatZcSgZBqyVkAbY.mp4">▶ Full video</a> · <a href="https://x.com/LeoTohyama/status/2131572850314342853">Post</a> · <code>Video</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131622606285709313/vid/avc1/720x1280/mJVQqJqpM8YD6hvm.mp4"><img src="assets/previews/2131622664779554840.webp" width="100%" alt="Tracing a dance with stick figures"></a><br>
+<b>Tracing a dance with stick figures</b><br>
+<sub><a href="https://x.com/Poyon3taivas/status/2131622664779554840">@Poyon3taivas</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131622606285709313/vid/avc1/720x1280/mJVQqJqpM8YD6hvm.mp4">▶ Full video</a> · <a href="https://x.com/Poyon3taivas/status/2131622664779554840">Post</a> · <code>Video</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131617429881311232/vid/avc1/1080x1080/oz2DJsjh2zcCbONo.mp4"><img src="assets/previews/2131618671529545786.webp" width="100%" alt="Replaying a drawing from one image"></a><br>
+<b>Replaying a drawing from one image</b><br>
+<sub><a href="https://x.com/hzxuang/status/2131618671529545786">@hzxuang</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131617429881311232/vid/avc1/1080x1080/oz2DJsjh2zcCbONo.mp4">▶ Full video</a> · <a href="https://x.com/hzxuang/status/2131618671529545786">Post</a> · <code>Drawing</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131582771663360000/vid/avc1/1920x1080/_XryfU_bwtfM49z9.mp4"><img src="assets/previews/2131582952773751227.webp" width="100%" alt="Chinese subtitles from video"></a><br>
+<b>Chinese subtitles from video</b><br>
+<sub><a href="https://x.com/aitoutiao/status/2131582952773751227">@aitoutiao</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131582771663360000/vid/avc1/1920x1080/_XryfU_bwtfM49z9.mp4">▶ Full video</a> · <a href="https://x.com/aitoutiao/status/2131582952773751227">Post</a> · <code>Video</code>
+</td>
+<td colspan="2"></td>
 </tr>
 </table>
 

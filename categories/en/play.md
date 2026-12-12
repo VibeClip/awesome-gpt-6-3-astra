@@ -1,6 +1,6 @@
 [← Awesome GPT-6.3 Astra](../../README.md#browse)
 
-# Games & simulation · 15
+# Games & simulation · 24
 
 | Project | GitHub | Format |
 | :--- | :--- | :--- |
@@ -100,6 +100,66 @@
 <b>Sunbreak Skate</b><br>
 <sub><a href="https://x.com/meow2149/status/2131490628240625900">@meow2149</a> · 2026-12-11</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131487276123533312/vid/avc1/2940x1734/V1DskU-ipqO7n_q9.mp4">▶ Full video</a> · <a href="https://x.com/meow2149/status/2131490628240625900">Post</a> · <code>3D</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131549678298664960/vid/avc1/1080x1350/Zen5zqoHoZppV1bM.mp4"><img src="../../assets/previews/2131549890820071752.webp" width="100%" alt="A game in space"></a><br>
+<b>A game in space</b><br>
+<sub><a href="https://x.com/NoirOneX/status/2131549890820071752">@NoirOneX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131549678298664960/vid/avc1/1080x1350/Zen5zqoHoZppV1bM.mp4">▶ Full video</a> · <a href="https://x.com/NoirOneX/status/2131549890820071752">Post</a> · <code>Space</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131620339994038272/vid/avc1/1280x720/cWFcyDX8yr59EoDl.mp4"><img src="../../assets/previews/2131622002322465207.webp" width="100%" alt="An eight-hour MMO prototype"></a><br>
+<b>An eight-hour MMO prototype</b><br>
+<sub><a href="https://x.com/Emilianooo/status/2131622002322465207">@Emilianooo</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131620339994038272/vid/avc1/1280x720/cWFcyDX8yr59EoDl.mp4">▶ Full video</a> · <a href="https://x.com/Emilianooo/status/2131622002322465207">Post</a> · <code>MMO</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131619916104994816/vid/avc1/1180x720/6kSsd0ILtlyiXlfJ.mp4"><img src="../../assets/previews/2131620602406715506.webp" width="100%" alt="Broadcast-style tennis game"></a><br>
+<b>Broadcast-style tennis game</b><br>
+<sub><a href="https://x.com/Ahussain4/status/2131620602406715506">@Ahussain4</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131619916104994816/vid/avc1/1180x720/6kSsd0ILtlyiXlfJ.mp4">▶ Full video</a> · <a href="https://x.com/Ahussain4/status/2131620602406715506">Post</a> · <code>Sports</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131565564967477248/vid/avc1/1080x1080/U7gMKC_Ca119J4cR.mp4"><img src="../../assets/previews/2131565664620212403.webp" width="100%" alt="Catch the flying hands"></a><br>
+<b>Catch the flying hands</b><br>
+<sub><a href="https://x.com/derekshreds/status/2131565664620212403">@derekshreds</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131565564967477248/vid/avc1/1080x1080/U7gMKC_Ca119J4cR.mp4">▶ Full video</a> · <a href="https://x.com/derekshreds/status/2131565664620212403">Post</a> · <code>Arcade</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4"><img src="../../assets/previews/2131479165413245259.webp" width="100%" alt="Chongqing in a twistable cube"></a><br>
+<b>Chongqing in a twistable cube</b><br>
+<sub><a href="https://x.com/mylifcc/status/2131479165413245259">@mylifcc</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4">▶ Full video</a> · <a href="https://x.com/mylifcc/status/2131479165413245259">Post</a> · <code>Puzzle</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4"><img src="../../assets/previews/2131474253505573013.webp" width="100%" alt="Aftershock · destruction physics"></a><br>
+<b>Aftershock · destruction physics</b><br>
+<sub><a href="https://x.com/mattshumer_/status/2131474253505573013">@mattshumer_</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4">▶ Full video</a> · <a href="https://x.com/mattshumer_/status/2131474253505573013">Post</a> · <code>Physics</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131606050034139137/vid/avc1/1624x1080/5ch8SYirmC1clutL.mp4"><img src="../../assets/previews/2131606697664000172.webp" width="100%" alt="Candy racing from a reference image"></a><br>
+<b>Candy racing from a reference image</b><br>
+<sub><a href="https://x.com/akokoi1/status/2131606697664000172">@akokoi1</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131606050034139137/vid/avc1/1624x1080/5ch8SYirmC1clutL.mp4">▶ Full video</a> · <a href="https://x.com/akokoi1/status/2131606697664000172">Post</a> · <code>3D</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131559140782649344/vid/avc1/1920x1080/DkId95rNQr3DCiaW.mp4"><img src="../../assets/previews/2131559216179769812.webp" width="100%" alt="First playable racing prototype"></a><br>
+<b>First playable racing prototype</b><br>
+<sub><a href="https://x.com/Famingg1/status/2131559216179769812">@Famingg1</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131559140782649344/vid/avc1/1920x1080/DkId95rNQr3DCiaW.mp4">▶ Full video</a> · <a href="https://x.com/Famingg1/status/2131559216179769812">Post</a> · <code>Racing</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131576394237030400/vid/avc1/2340x1494/rSWjgqBUCwtkNugB.mp4"><img src="../../assets/previews/2131577916769362210.webp" width="100%" alt="Seaplane takeoff and landing"></a><br>
+<b>Seaplane takeoff and landing</b><br>
+<sub><a href="https://x.com/qingzhoucloud/status/2131577916769362210">@qingzhoucloud</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131576394237030400/vid/avc1/2340x1494/rSWjgqBUCwtkNugB.mp4">▶ Full video</a> · <a href="https://x.com/qingzhoucloud/status/2131577916769362210">Post</a> · <code>Simulation</code>
 </td>
 <td colspan="1"></td>
 </tr>

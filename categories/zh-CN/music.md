@@ -1,6 +1,6 @@
 [← Awesome GPT-6.3 Astra](../../README.zh-CN.md#browse)
 
-# 音乐与声音 · 9
+# 音乐与声音 · 13
 
 | 项目 | GitHub | 类型 |
 | :--- | :--- | :--- |
@@ -61,7 +61,32 @@
 <sub><a href="https://x.com/MrTacticalX/status/2131573789582631280">@MrTacticalX</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131573014202335233/vid/avc1/1080x1350/791JYwaqENDcu9cl.mp4">▶ 完整视频</a> · <a href="https://x.com/MrTacticalX/status/2131573789582631280">原帖</a> · <code>Blender</code>
 </td>
-<td colspan="1"></td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131522319260819456/vid/avc1/3840x2160/F8JNaTR82KtX6FY_.mp4"><img src="../../assets/previews/2131522474248642570.webp" width="100%" alt="一句提示词写出 Dubstep"></a><br>
+<b>一句提示词写出 Dubstep</b><br>
+<sub><a href="https://x.com/julianallchin/status/2131522474248642570">@julianallchin</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131522319260819456/vid/avc1/3840x2160/F8JNaTR82KtX6FY_.mp4">▶ 完整视频</a> · <a href="https://x.com/julianallchin/status/2131522474248642570">原帖</a> · <code>Audio</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131524483324256256/vid/avc1/3840x2160/2rApxVlJK0GhXU2Y.mp4"><img src="../../assets/previews/2131525452095230302.webp" width="100%" alt="用 Suno 改编圣诞歌曲"></a><br>
+<b>用 Suno 改编圣诞歌曲</b><br>
+<sub><a href="https://x.com/minchoi/status/2131525452095230302">@minchoi</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131524483324256256/vid/avc1/3840x2160/2rApxVlJK0GhXU2Y.mp4">▶ 完整视频</a> · <a href="https://x.com/minchoi/status/2131525452095230302">原帖</a> · <code>Suno+GPT</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567027060174848/vid/avc1/1920x1080/W8TJ2EIxVj7lyVoI.mp4"><img src="../../assets/previews/2131567149768741157.webp" width="100%" alt="用代码合成海浪、鸥鸣与钟声"></a><br>
+<b>用代码合成海浪、鸥鸣与钟声</b><br>
+<sub><a href="https://x.com/GodanLeeX/status/2131567149768741157">@GodanLeeX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567027060174848/vid/avc1/1920x1080/W8TJ2EIxVj7lyVoI.mp4">▶ 完整视频</a> · <a href="https://x.com/GodanLeeX/status/2131567149768741157">原帖</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131605743451435008/vid/avc1/1920x1080/7BUjTG7dPzX4ZClI.mp4"><img src="../../assets/previews/2131606258474188871.webp" width="100%" alt="跟着音乐运转的连锁机关"></a><br>
+<b>跟着音乐运转的连锁机关</b><br>
+<sub><a href="https://x.com/midori_tatsuta/status/2131606258474188871">@midori_tatsuta</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131605743451435008/vid/avc1/1920x1080/7BUjTG7dPzX4ZClI.mp4">▶ 完整视频</a> · <a href="https://x.com/midori_tatsuta/status/2131606258474188871">原帖</a> · <code>Three.js</code>
+</td>
 </tr>
 </table>
 

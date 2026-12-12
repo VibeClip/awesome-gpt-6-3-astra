@@ -1,6 +1,6 @@
 [← Awesome GPT-6.3 Astra](../../README.ja.md#browse)
 
-# 映像とアニメーション · 19
+# 映像とアニメーション · 32
 
 | プロジェクト | GitHub | 形式 |
 | :--- | :--- | :--- |
@@ -127,6 +127,96 @@
 <sub><a href="https://x.com/edgarasben/status/2131551732341903463">@edgarasben</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131551683373154304/vid/avc1/1920x800/rUpFEyLuV61Izm9u.mp4">▶ 全編</a> · <a href="https://x.com/edgarasben/status/2131551732341903463">元投稿</a> · <code>Code</code>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131619719321108480/vid/avc1/3840x2160/wKVcYaq-hSmIh6Qx.mp4"><img src="../../assets/previews/2131621136991650046.webp" width="100%" alt="龍に乗るペリカン"></a><br>
+<b>龍に乗るペリカン</b><br>
+<sub><a href="https://x.com/Mileson07/status/2131621136991650046">@Mileson07</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131619719321108480/vid/avc1/3840x2160/wKVcYaq-hSmIh6Qx.mp4">▶ 全編</a> · <a href="https://x.com/Mileson07/status/2131621136991650046">元投稿</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4"><img src="../../assets/previews/2131550852582371648.webp" width="100%" alt="マントをなびかせる子猫"></a><br>
+<b>マントをなびかせる子猫</b><br>
+<sub><a href="https://x.com/leo114119/status/2131550852582371648">@leo114119</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4">▶ 全編</a> · <a href="https://x.com/leo114119/status/2131550852582371648">元投稿</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131564898283081728/vid/avc1/1080x1350/giYfWl7l3a-TO6Vj.mp4"><img src="../../assets/previews/2131566922101842032.webp" width="100%" alt="始皇帝と子供用遊具"></a><br>
+<b>始皇帝と子供用遊具</b><br>
+<sub><a href="https://x.com/mind2one/status/2131566922101842032">@mind2one</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131564898283081728/vid/avc1/1080x1350/giYfWl7l3a-TO6Vj.mp4">▶ 全編</a> · <a href="https://x.com/mind2one/status/2131566922101842032">元投稿</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131621475732033536/vid/avc1/1920x1080/3vuMXwRTp5A2KMz-.mp4"><img src="../../assets/previews/2131622404048957881.webp" width="100%" alt="Schematicの紹介映像"></a><br>
+<b>Schematicの紹介映像</b><br>
+<sub><a href="https://x.com/BethStachenfeld/status/2131622404048957881">@BethStachenfeld</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131621475732033536/vid/avc1/1920x1080/3vuMXwRTp5A2KMz-.mp4">▶ 全編</a> · <a href="https://x.com/BethStachenfeld/status/2131622404048957881">元投稿</a> · <code>Product</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131504210739187712/vid/avc1/1920x1080/UIkfEqHQmv6k1CZL.mp4"><img src="../../assets/previews/2131504297292771449.webp" width="100%" alt="Hyperframeの初回出力"></a><br>
+<b>Hyperframeの初回出力</b><br>
+<sub><a href="https://x.com/tsyn18/status/2131504297292771449">@tsyn18</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131504210739187712/vid/avc1/1920x1080/UIkfEqHQmv6k1CZL.mp4">▶ 全編</a> · <a href="https://x.com/tsyn18/status/2131504297292771449">元投稿</a> · <code>Hyperframe</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131583450968903680/vid/avc1/3840x2160/MUF5vWex3a_idN2r.mp4"><img src="../../assets/previews/2131623833605914732.webp" width="100%" alt="ブラックホールへの落下"></a><br>
+<b>ブラックホールへの落下</b><br>
+<sub><a href="https://x.com/FatFishAIWorld/status/2131623833605914732">@FatFishAIWorld</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131583450968903680/vid/avc1/3840x2160/MUF5vWex3a_idN2r.mp4">▶ 全編</a> · <a href="https://x.com/FatFishAIWorld/status/2131623833605914732">元投稿</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131539323287932928/vid/avc1/1280x720/NLd2GiL9vk_J8lR6.mp4"><img src="../../assets/previews/2131541012703248596.webp" width="100%" alt="コードで描くアニメ"></a><br>
+<b>コードで描くアニメ</b><br>
+<sub><a href="https://x.com/chrysanthemumXX/status/2131541012703248596">@chrysanthemumXX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131539323287932928/vid/avc1/1280x720/NLd2GiL9vk_J8lR6.mp4">▶ 全編</a> · <a href="https://x.com/chrysanthemumXX/status/2131541012703248596">元投稿</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131622912734171136/vid/avc1/1920x1080/FOMsUpXAdPfc_DwJ.mp4"><img src="../../assets/previews/2131623413311812087.webp" width="100%" alt="ダンブルちゃんとデビちゃん"></a><br>
+<b>ダンブルちゃんとデビちゃん</b><br>
+<sub><a href="https://x.com/dansanburu/status/2131623413311812087">@dansanburu</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131622912734171136/vid/avc1/1920x1080/FOMsUpXAdPfc_DwJ.mp4">▶ 全編</a> · <a href="https://x.com/dansanburu/status/2131623413311812087">元投稿</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131538177127276544/vid/avc1/1080x1350/Gd9HFlRfJfYNSgtt.mp4"><img src="../../assets/previews/2131538199503880576.webp" width="100%" alt="自著の紹介動画"></a><br>
+<b>自著の紹介動画</b><br>
+<sub><a href="https://x.com/shields_pikes/status/2131538199503880576">@shields_pikes</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131538177127276544/vid/avc1/1080x1350/Gd9HFlRfJfYNSgtt.mp4">▶ 全編</a> · <a href="https://x.com/shields_pikes/status/2131538199503880576">元投稿</a> · <code>Book</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567322465013760/vid/avc1/1920x1080/7lMoNeFnyZ2yi-98.mp4"><img src="../../assets/previews/2131567438164848922.webp" width="100%" alt="宮殿を自転車で巡る"></a><br>
+<b>宮殿を自転車で巡る</b><br>
+<sub><a href="https://x.com/NoraBestAI/status/2131567438164848922">@NoraBestAI</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567322465013760/vid/avc1/1920x1080/7lMoNeFnyZ2yi-98.mp4">▶ 全編</a> · <a href="https://x.com/NoraBestAI/status/2131567438164848922">元投稿</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4"><img src="../../assets/previews/2131579293029597259.webp" width="100%" alt="C++で描く全19カット"></a><br>
+<b>C++で描く全19カット</b><br>
+<sub><a href="https://x.com/studio_yebisu/status/2131579293029597259">@studio_yebisu</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4">▶ 全編</a> · <a href="https://x.com/studio_yebisu/status/2131579293029597259">元投稿</a> · <code>C++</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567881817108480/vid/avc1/2160x1080/wPca4lEfsvlMrIKd.mp4"><img src="../../assets/previews/2131567982744903925.webp" width="100%" alt="テーマ自由の実験アニメ"></a><br>
+<b>テーマ自由の実験アニメ</b><br>
+<sub><a href="https://x.com/bdmarotta/status/2131567982744903925">@bdmarotta</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567881817108480/vid/avc1/2160x1080/wPca4lEfsvlMrIKd.mp4">▶ 全編</a> · <a href="https://x.com/bdmarotta/status/2131567982744903925">元投稿</a> · <code>Motion</code>
+<details><summary>📝 Prompt</summary>make an experimental animation. your choice on content. just show me the wildest and most interesting limits of what you can do</details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131553657560715264/vid/avc1/1920x1080/jcRs1jV4Fig0n4DI.mp4"><img src="../../assets/previews/2131553749780906293.webp" width="100%" alt="砂絵で見る米国の250年"></a><br>
+<b>砂絵で見る米国の250年</b><br>
+<sub><a href="https://x.com/Michaelzsguo/status/2131553749780906293">@Michaelzsguo</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131553657560715264/vid/avc1/1920x1080/jcRs1jV4Fig0n4DI.mp4">▶ 全編</a> · <a href="https://x.com/Michaelzsguo/status/2131553749780906293">元投稿</a> · <code>Code</code>
+</td>
+<td colspan="2"></td>
 </tr>
 </table>
 

@@ -1,6 +1,6 @@
 [← Awesome GPT-6.3 Astra](../../README.es.md#browse)
 
-# 3D y arquitectura · 14
+# 3D y arquitectura · 24
 
 | Proyecto | GitHub | Tipo |
 | :--- | :--- | :--- |
@@ -87,6 +87,75 @@
 <sub><a href="https://x.com/mxllkm/status/2131614893031961028">@mxllkm</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131614764598276096/vid/avc1/1920x1080/wAM7J4zoJBWDDAdy.mp4">▶ Vídeo</a> · <a href="https://x.com/mxllkm/status/2131614893031961028">Publicación</a> · <code>Three.js</code>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131610077198983168/vid/avc1/1344x640/Kr09eKd_7fk3s2Sn.mp4"><img src="../../assets/previews/2131610157524107356.webp" width="100%" alt="Una tobera del azul al dorado"></a><br>
+<b>Una tobera del azul al dorado</b><br>
+<sub><a href="https://x.com/roughneckactual/status/2131610157524107356">@roughneckactual</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131610077198983168/vid/avc1/1344x640/Kr09eKd_7fk3s2Sn.mp4">▶ Vídeo</a> · <a href="https://x.com/roughneckactual/status/2131610157524107356">Publicación</a> · <code>3D</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131578866322075648/vid/avc1/720x1280/7dX_Pjl2itoi8C1O.mp4"><img src="../../assets/previews/2131578988732822011.webp" width="100%" alt="Animación con Three.js"></a><br>
+<b>Animación con Three.js</b><br>
+<sub><a href="https://x.com/teknoding/status/2131578988732822011">@teknoding</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131578866322075648/vid/avc1/720x1280/7dX_Pjl2itoi8C1O.mp4">▶ Vídeo</a> · <a href="https://x.com/teknoding/status/2131578988732822011">Publicación</a> · <code>Three.js</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131517949068668928/vid/avc1/1920x816/Jh5Bo0infPYxckF-.mp4"><img src="../../assets/previews/2131518901649637638.webp" width="100%" alt="Ciudad de portales renderizada en la nube"></a><br>
+<b>Ciudad de portales renderizada en la nube</b><br>
+<sub><a href="https://x.com/startvoyager/status/2131518901649637638">@startvoyager</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131517949068668928/vid/avc1/1920x816/Jh5Bo0infPYxckF-.mp4">▶ Vídeo</a> · <a href="https://x.com/startvoyager/status/2131518901649637638">Publicación</a> · <code>Blender+Voyager</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131537004789895168/vid/avc1/1440x1080/HAWQVhpBpF39tQHI.mp4"><img src="../../assets/previews/2131537082774700214.webp" width="100%" alt="Ciudad creada con Higgsfield"></a><br>
+<b>Ciudad creada con Higgsfield</b><br>
+<sub><a href="https://x.com/higgsfield_ai/status/2131537082774700214">@higgsfield_ai</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131537004789895168/vid/avc1/1440x1080/HAWQVhpBpF39tQHI.mp4">▶ Vídeo</a> · <a href="https://x.com/higgsfield_ai/status/2131537082774700214">Publicación</a> · <code>Higgsfield+GPT</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4"><img src="../../assets/previews/2131507992092971384.webp" width="100%" alt="Librería Lello de Oporto"></a><br>
+<b>Librería Lello de Oporto</b><br>
+<sub><a href="https://x.com/janstevens/status/2131507992092971384">@janstevens</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4">▶ Vídeo</a> · <a href="https://x.com/janstevens/status/2131507992092971384">Publicación</a> · <code>Blender</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131564764715499520/vid/avc1/1920x1080/etlmBbqOe0eiRv0s.mp4"><img src="../../assets/previews/2131565486416752714.webp" width="100%" alt="Aterrizaje de un cohete en el mar"></a><br>
+<b>Aterrizaje de un cohete en el mar</b><br>
+<sub><a href="https://x.com/xiaomovps/status/2131565486416752714">@xiaomovps</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131564764715499520/vid/avc1/1920x1080/etlmBbqOe0eiRv0s.mp4">▶ Vídeo</a> · <a href="https://x.com/xiaomovps/status/2131565486416752714">Publicación</a> · <code>Simulation</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131618392230756352/vid/avc1/3840x2160/nNoSIEFWnOOk6Mhw.mp4"><img src="../../assets/previews/2131618510321385852.webp" width="100%" alt="Curva de Morant en Banff"></a><br>
+<b>Curva de Morant en Banff</b><br>
+<sub><a href="https://x.com/tokifyi/status/2131618510321385852">@tokifyi</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131618392230756352/vid/avc1/3840x2160/nNoSIEFWnOOk6Mhw.mp4">▶ Vídeo</a> · <a href="https://x.com/tokifyi/status/2131618510321385852">Publicación</a> · <code>3D</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131524111059046400/vid/avc1/1920x1080/bDf91QIbq6fczcMk.mp4"><img src="../../assets/previews/2131524265325608977.webp" width="100%" alt="Barco pirata y bandera en movimiento"></a><br>
+<b>Barco pirata y bandera en movimiento</b><br>
+<sub><a href="https://x.com/datathot/status/2131524265325608977">@datathot</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131524111059046400/vid/avc1/1920x1080/bDf91QIbq6fczcMk.mp4">▶ Vídeo</a> · <a href="https://x.com/datathot/status/2131524265325608977">Publicación</a> · <code>Benchmark</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131610677328666626/vid/avc1/1920x816/Egv1jPlSiQ0zjFPy.mp4"><img src="../../assets/previews/2131610725328293969.webp" width="100%" alt="Mundo de papel con Three.js"></a><br>
+<b>Mundo de papel con Three.js</b><br>
+<sub><a href="https://x.com/JIN21685260/status/2131610725328293969">@JIN21685260</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131610677328666626/vid/avc1/1920x816/Egv1jPlSiQ0zjFPy.mp4">▶ Vídeo</a> · <a href="https://x.com/JIN21685260/status/2131610725328293969">Publicación</a> · <code>Three.js+Images</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131568497159462912/vid/avc1/1280x720/Hxq-Q1bMSKfIab80.mp4"><img src="../../assets/previews/2131568529304633470.webp" width="100%" alt="Santuario de Itsukushima"></a><br>
+<b>Santuario de Itsukushima</b><br>
+<sub><a href="https://x.com/Ayu_AI_0912/status/2131568529304633470">@Ayu_AI_0912</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131568497159462912/vid/avc1/1280x720/Hxq-Q1bMSKfIab80.mp4">▶ Vídeo</a> · <a href="https://x.com/Ayu_AI_0912/status/2131568529304633470">Publicación</a> · <code>Blender</code>
+</td>
+<td colspan="2"></td>
 </tr>
 </table>
 

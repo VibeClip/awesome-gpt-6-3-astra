@@ -1,6 +1,6 @@
 [← Awesome GPT-6.3 Astra](../../README.zh-CN.md#browse)
 
-# 游戏与模拟 · 15
+# 游戏与模拟 · 24
 
 | 项目 | GitHub | 类型 |
 | :--- | :--- | :--- |
@@ -100,6 +100,66 @@
 <b>Sunbreak Skate 滑板游戏</b><br>
 <sub><a href="https://x.com/meow2149/status/2131490628240625900">@meow2149</a> · 2026-12-11</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131487276123533312/vid/avc1/2940x1734/V1DskU-ipqO7n_q9.mp4">▶ 完整视频</a> · <a href="https://x.com/meow2149/status/2131490628240625900">原帖</a> · <code>3D</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131549678298664960/vid/avc1/1080x1350/Zen5zqoHoZppV1bM.mp4"><img src="../../assets/previews/2131549890820071752.webp" width="100%" alt="太空游戏"></a><br>
+<b>太空游戏</b><br>
+<sub><a href="https://x.com/NoirOneX/status/2131549890820071752">@NoirOneX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131549678298664960/vid/avc1/1080x1350/Zen5zqoHoZppV1bM.mp4">▶ 完整视频</a> · <a href="https://x.com/NoirOneX/status/2131549890820071752">原帖</a> · <code>Space</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131620339994038272/vid/avc1/1280x720/cWFcyDX8yr59EoDl.mp4"><img src="../../assets/previews/2131622002322465207.webp" width="100%" alt="八小时多人在线游戏原型"></a><br>
+<b>八小时多人在线游戏原型</b><br>
+<sub><a href="https://x.com/Emilianooo/status/2131622002322465207">@Emilianooo</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131620339994038272/vid/avc1/1280x720/cWFcyDX8yr59EoDl.mp4">▶ 完整视频</a> · <a href="https://x.com/Emilianooo/status/2131622002322465207">原帖</a> · <code>MMO</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131619916104994816/vid/avc1/1180x720/6kSsd0ILtlyiXlfJ.mp4"><img src="../../assets/previews/2131620602406715506.webp" width="100%" alt="电视转播视角网球赛"></a><br>
+<b>电视转播视角网球赛</b><br>
+<sub><a href="https://x.com/Ahussain4/status/2131620602406715506">@Ahussain4</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131619916104994816/vid/avc1/1180x720/6kSsd0ILtlyiXlfJ.mp4">▶ 完整视频</a> · <a href="https://x.com/Ahussain4/status/2131620602406715506">原帖</a> · <code>Sports</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131565564967477248/vid/avc1/1080x1080/U7gMKC_Ca119J4cR.mp4"><img src="../../assets/previews/2131565664620212403.webp" width="100%" alt="抓住飞来的手"></a><br>
+<b>抓住飞来的手</b><br>
+<sub><a href="https://x.com/derekshreds/status/2131565664620212403">@derekshreds</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131565564967477248/vid/avc1/1080x1080/U7gMKC_Ca119J4cR.mp4">▶ 完整视频</a> · <a href="https://x.com/derekshreds/status/2131565664620212403">原帖</a> · <code>Arcade</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4"><img src="../../assets/previews/2131479165413245259.webp" width="100%" alt="可扭转的山城魔方，27 个独立街区"></a><br>
+<b>可扭转的山城魔方，27 个独立街区</b><br>
+<sub><a href="https://x.com/mylifcc/status/2131479165413245259">@mylifcc</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4">▶ 完整视频</a> · <a href="https://x.com/mylifcc/status/2131479165413245259">原帖</a> · <code>Puzzle</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4"><img src="../../assets/previews/2131474253505573013.webp" width="100%" alt="Aftershock 破坏物理游戏"></a><br>
+<b>Aftershock 破坏物理游戏</b><br>
+<sub><a href="https://x.com/mattshumer_/status/2131474253505573013">@mattshumer_</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4">▶ 完整视频</a> · <a href="https://x.com/mattshumer_/status/2131474253505573013">原帖</a> · <code>Physics</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131606050034139137/vid/avc1/1624x1080/5ch8SYirmC1clutL.mp4"><img src="../../assets/previews/2131606697664000172.webp" width="100%" alt="从概念图到糖果赛车游戏"></a><br>
+<b>从概念图到糖果赛车游戏</b><br>
+<sub><a href="https://x.com/akokoi1/status/2131606697664000172">@akokoi1</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131606050034139137/vid/avc1/1624x1080/5ch8SYirmC1clutL.mp4">▶ 完整视频</a> · <a href="https://x.com/akokoi1/status/2131606697664000172">原帖</a> · <code>3D</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131559140782649344/vid/avc1/1920x1080/DkId95rNQr3DCiaW.mp4"><img src="../../assets/previews/2131559216179769812.webp" width="100%" alt="赛车游戏首个可玩版本"></a><br>
+<b>赛车游戏首个可玩版本</b><br>
+<sub><a href="https://x.com/Famingg1/status/2131559216179769812">@Famingg1</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131559140782649344/vid/avc1/1920x1080/DkId95rNQr3DCiaW.mp4">▶ 完整视频</a> · <a href="https://x.com/Famingg1/status/2131559216179769812">原帖</a> · <code>Racing</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131576394237030400/vid/avc1/2340x1494/rSWjgqBUCwtkNugB.mp4"><img src="../../assets/previews/2131577916769362210.webp" width="100%" alt="水上飞机起降小游戏"></a><br>
+<b>水上飞机起降小游戏</b><br>
+<sub><a href="https://x.com/qingzhoucloud/status/2131577916769362210">@qingzhoucloud</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131576394237030400/vid/avc1/2340x1494/rSWjgqBUCwtkNugB.mp4">▶ 完整视频</a> · <a href="https://x.com/qingzhoucloud/status/2131577916769362210">原帖</a> · <code>Simulation</code>
 </td>
 <td colspan="1"></td>
 </tr>

@@ -1,6 +1,6 @@
 [← Awesome GPT-6.3 Astra](../../README.ja.md#browse)
 
-# 音楽と音響 · 9
+# 音楽と音響 · 13
 
 | プロジェクト | GitHub | 形式 |
 | :--- | :--- | :--- |
@@ -61,7 +61,32 @@
 <sub><a href="https://x.com/MrTacticalX/status/2131573789582631280">@MrTacticalX</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131573014202335233/vid/avc1/1080x1350/791JYwaqENDcu9cl.mp4">▶ 全編</a> · <a href="https://x.com/MrTacticalX/status/2131573789582631280">元投稿</a> · <code>Blender</code>
 </td>
-<td colspan="1"></td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131522319260819456/vid/avc1/3840x2160/F8JNaTR82KtX6FY_.mp4"><img src="../../assets/previews/2131522474248642570.webp" width="100%" alt="一言から生まれたダブステップ"></a><br>
+<b>一言から生まれたダブステップ</b><br>
+<sub><a href="https://x.com/julianallchin/status/2131522474248642570">@julianallchin</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131522319260819456/vid/avc1/3840x2160/F8JNaTR82KtX6FY_.mp4">▶ 全編</a> · <a href="https://x.com/julianallchin/status/2131522474248642570">元投稿</a> · <code>Audio</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131524483324256256/vid/avc1/3840x2160/2rApxVlJK0GhXU2Y.mp4"><img src="../../assets/previews/2131525452095230302.webp" width="100%" alt="Sunoでクリスマス曲を編曲"></a><br>
+<b>Sunoでクリスマス曲を編曲</b><br>
+<sub><a href="https://x.com/minchoi/status/2131525452095230302">@minchoi</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131524483324256256/vid/avc1/3840x2160/2rApxVlJK0GhXU2Y.mp4">▶ 全編</a> · <a href="https://x.com/minchoi/status/2131525452095230302">元投稿</a> · <code>Suno+GPT</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567027060174848/vid/avc1/1920x1080/W8TJ2EIxVj7lyVoI.mp4"><img src="../../assets/previews/2131567149768741157.webp" width="100%" alt="コードで作る波とカモメと鐘の音"></a><br>
+<b>コードで作る波とカモメと鐘の音</b><br>
+<sub><a href="https://x.com/GodanLeeX/status/2131567149768741157">@GodanLeeX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567027060174848/vid/avc1/1920x1080/W8TJ2EIxVj7lyVoI.mp4">▶ 全編</a> · <a href="https://x.com/GodanLeeX/status/2131567149768741157">元投稿</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131605743451435008/vid/avc1/1920x1080/7BUjTG7dPzX4ZClI.mp4"><img src="../../assets/previews/2131606258474188871.webp" width="100%" alt="音楽に合わせたからくり装置"></a><br>
+<b>音楽に合わせたからくり装置</b><br>
+<sub><a href="https://x.com/midori_tatsuta/status/2131606258474188871">@midori_tatsuta</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131605743451435008/vid/avc1/1920x1080/7BUjTG7dPzX4ZClI.mp4">▶ 全編</a> · <a href="https://x.com/midori_tatsuta/status/2131606258474188871">元投稿</a> · <code>Three.js</code>
+</td>
 </tr>
 </table>
 

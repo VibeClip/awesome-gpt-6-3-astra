@@ -1,6 +1,6 @@
 [← Awesome GPT-6.3 Astra](../../README.es.md#browse)
 
-# Cine y animación · 19
+# Cine y animación · 32
 
 | Proyecto | GitHub | Tipo |
 | :--- | :--- | :--- |
@@ -127,6 +127,96 @@
 <sub><a href="https://x.com/edgarasben/status/2131551732341903463">@edgarasben</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131551683373154304/vid/avc1/1920x800/rUpFEyLuV61Izm9u.mp4">▶ Vídeo</a> · <a href="https://x.com/edgarasben/status/2131551732341903463">Publicación</a> · <code>Code</code>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131619719321108480/vid/avc1/3840x2160/wKVcYaq-hSmIh6Qx.mp4"><img src="../../assets/previews/2131621136991650046.webp" width="100%" alt="Pelícano sobre un dragón"></a><br>
+<b>Pelícano sobre un dragón</b><br>
+<sub><a href="https://x.com/Mileson07/status/2131621136991650046">@Mileson07</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131619719321108480/vid/avc1/3840x2160/wKVcYaq-hSmIh6Qx.mp4">▶ Vídeo</a> · <a href="https://x.com/Mileson07/status/2131621136991650046">Publicación</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4"><img src="../../assets/previews/2131550852582371648.webp" width="100%" alt="Un gatito con capa al viento"></a><br>
+<b>Un gatito con capa al viento</b><br>
+<sub><a href="https://x.com/leo114119/status/2131550852582371648">@leo114119</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4">▶ Vídeo</a> · <a href="https://x.com/leo114119/status/2131550852582371648">Publicación</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131564898283081728/vid/avc1/1080x1350/giYfWl7l3a-TO6Vj.mp4"><img src="../../assets/previews/2131566922101842032.webp" width="100%" alt="Un emperador en una atracción infantil"></a><br>
+<b>Un emperador en una atracción infantil</b><br>
+<sub><a href="https://x.com/mind2one/status/2131566922101842032">@mind2one</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131564898283081728/vid/avc1/1080x1350/giYfWl7l3a-TO6Vj.mp4">▶ Vídeo</a> · <a href="https://x.com/mind2one/status/2131566922101842032">Publicación</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131621475732033536/vid/avc1/1920x1080/3vuMXwRTp5A2KMz-.mp4"><img src="../../assets/previews/2131622404048957881.webp" width="100%" alt="Presentación de Schematic"></a><br>
+<b>Presentación de Schematic</b><br>
+<sub><a href="https://x.com/BethStachenfeld/status/2131622404048957881">@BethStachenfeld</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131621475732033536/vid/avc1/1920x1080/3vuMXwRTp5A2KMz-.mp4">▶ Vídeo</a> · <a href="https://x.com/BethStachenfeld/status/2131622404048957881">Publicación</a> · <code>Product</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131504210739187712/vid/avc1/1920x1080/UIkfEqHQmv6k1CZL.mp4"><img src="../../assets/previews/2131504297292771449.webp" width="100%" alt="Primera animación con Hyperframe"></a><br>
+<b>Primera animación con Hyperframe</b><br>
+<sub><a href="https://x.com/tsyn18/status/2131504297292771449">@tsyn18</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131504210739187712/vid/avc1/1920x1080/UIkfEqHQmv6k1CZL.mp4">▶ Vídeo</a> · <a href="https://x.com/tsyn18/status/2131504297292771449">Publicación</a> · <code>Hyperframe</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131583450968903680/vid/avc1/3840x2160/MUF5vWex3a_idN2r.mp4"><img src="../../assets/previews/2131623833605914732.webp" width="100%" alt="Caída en un agujero negro"></a><br>
+<b>Caída en un agujero negro</b><br>
+<sub><a href="https://x.com/FatFishAIWorld/status/2131623833605914732">@FatFishAIWorld</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131583450968903680/vid/avc1/3840x2160/MUF5vWex3a_idN2r.mp4">▶ Vídeo</a> · <a href="https://x.com/FatFishAIWorld/status/2131623833605914732">Publicación</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131539323287932928/vid/avc1/1280x720/NLd2GiL9vk_J8lR6.mp4"><img src="../../assets/previews/2131541012703248596.webp" width="100%" alt="Anime dibujado con código"></a><br>
+<b>Anime dibujado con código</b><br>
+<sub><a href="https://x.com/chrysanthemumXX/status/2131541012703248596">@chrysanthemumXX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131539323287932928/vid/avc1/1280x720/NLd2GiL9vk_J8lR6.mp4">▶ Vídeo</a> · <a href="https://x.com/chrysanthemumXX/status/2131541012703248596">Publicación</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131622912734171136/vid/avc1/1920x1080/FOMsUpXAdPfc_DwJ.mp4"><img src="../../assets/previews/2131623413311812087.webp" width="100%" alt="Dúo animado"></a><br>
+<b>Dúo animado</b><br>
+<sub><a href="https://x.com/dansanburu/status/2131623413311812087">@dansanburu</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131622912734171136/vid/avc1/1920x1080/FOMsUpXAdPfc_DwJ.mp4">▶ Vídeo</a> · <a href="https://x.com/dansanburu/status/2131623413311812087">Publicación</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131538177127276544/vid/avc1/1080x1350/Gd9HFlRfJfYNSgtt.mp4"><img src="../../assets/previews/2131538199503880576.webp" width="100%" alt="Avance de un libro por su autor"></a><br>
+<b>Avance de un libro por su autor</b><br>
+<sub><a href="https://x.com/shields_pikes/status/2131538199503880576">@shields_pikes</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131538177127276544/vid/avc1/1080x1350/Gd9HFlRfJfYNSgtt.mp4">▶ Vídeo</a> · <a href="https://x.com/shields_pikes/status/2131538199503880576">Publicación</a> · <code>Book</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567322465013760/vid/avc1/1920x1080/7lMoNeFnyZ2yi-98.mp4"><img src="../../assets/previews/2131567438164848922.webp" width="100%" alt="En bicicleta por un palacio"></a><br>
+<b>En bicicleta por un palacio</b><br>
+<sub><a href="https://x.com/NoraBestAI/status/2131567438164848922">@NoraBestAI</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567322465013760/vid/avc1/1920x1080/7lMoNeFnyZ2yi-98.mp4">▶ Vídeo</a> · <a href="https://x.com/NoraBestAI/status/2131567438164848922">Publicación</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4"><img src="../../assets/previews/2131579293029597259.webp" width="100%" alt="Corto de 19 planos en C++"></a><br>
+<b>Corto de 19 planos en C++</b><br>
+<sub><a href="https://x.com/studio_yebisu/status/2131579293029597259">@studio_yebisu</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4">▶ Vídeo</a> · <a href="https://x.com/studio_yebisu/status/2131579293029597259">Publicación</a> · <code>C++</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567881817108480/vid/avc1/2160x1080/wPca4lEfsvlMrIKd.mp4"><img src="../../assets/previews/2131567982744903925.webp" width="100%" alt="Animación experimental de tema libre"></a><br>
+<b>Animación experimental de tema libre</b><br>
+<sub><a href="https://x.com/bdmarotta/status/2131567982744903925">@bdmarotta</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567881817108480/vid/avc1/2160x1080/wPca4lEfsvlMrIKd.mp4">▶ Vídeo</a> · <a href="https://x.com/bdmarotta/status/2131567982744903925">Publicación</a> · <code>Motion</code>
+<details><summary>📝 Prompt</summary>make an experimental animation. your choice on content. just show me the wildest and most interesting limits of what you can do</details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131553657560715264/vid/avc1/1920x1080/jcRs1jV4Fig0n4DI.mp4"><img src="../../assets/previews/2131553749780906293.webp" width="100%" alt="250 años de historia de EE. UU. en arena"></a><br>
+<b>250 años de historia de EE. UU. en arena</b><br>
+<sub><a href="https://x.com/Michaelzsguo/status/2131553749780906293">@Michaelzsguo</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131553657560715264/vid/avc1/1920x1080/jcRs1jV4Fig0n4DI.mp4">▶ Vídeo</a> · <a href="https://x.com/Michaelzsguo/status/2131553749780906293">Publicación</a> · <code>Code</code>
+</td>
+<td colspan="2"></td>
 </tr>
 </table>
 

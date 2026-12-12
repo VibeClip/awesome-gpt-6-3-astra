@@ -1,6 +1,6 @@
 [← Awesome GPT-6.3 Astra](../../README.zh-CN.md#browse)
 
-# 3D 与建筑重建 · 14
+# 3D 与建筑重建 · 24
 
 | 项目 | GitHub | 类型 |
 | :--- | :--- | :--- |
@@ -87,6 +87,75 @@
 <sub><a href="https://x.com/mxllkm/status/2131614893031961028">@mxllkm</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131614764598276096/vid/avc1/1920x1080/wAM7J4zoJBWDDAdy.mp4">▶ 完整视频</a> · <a href="https://x.com/mxllkm/status/2131614893031961028">原帖</a> · <code>Three.js</code>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131610077198983168/vid/avc1/1344x640/Kr09eKd_7fk3s2Sn.mp4"><img src="../../assets/previews/2131610157524107356.webp" width="100%" alt="从蓝焰到金焰的喷口变化"></a><br>
+<b>从蓝焰到金焰的喷口变化</b><br>
+<sub><a href="https://x.com/roughneckactual/status/2131610157524107356">@roughneckactual</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131610077198983168/vid/avc1/1344x640/Kr09eKd_7fk3s2Sn.mp4">▶ 完整视频</a> · <a href="https://x.com/roughneckactual/status/2131610157524107356">原帖</a> · <code>3D</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131578866322075648/vid/avc1/720x1280/7dX_Pjl2itoi8C1O.mp4"><img src="../../assets/previews/2131578988732822011.webp" width="100%" alt="Three.js 三维动画实验"></a><br>
+<b>Three.js 三维动画实验</b><br>
+<sub><a href="https://x.com/teknoding/status/2131578988732822011">@teknoding</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131578866322075648/vid/avc1/720x1280/7dX_Pjl2itoi8C1O.mp4">▶ 完整视频</a> · <a href="https://x.com/teknoding/status/2131578988732822011">原帖</a> · <code>Three.js</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131517949068668928/vid/avc1/1920x816/Jh5Bo0infPYxckF-.mp4"><img src="../../assets/previews/2131518901649637638.webp" width="100%" alt="云端渲染的传送门之城"></a><br>
+<b>云端渲染的传送门之城</b><br>
+<sub><a href="https://x.com/startvoyager/status/2131518901649637638">@startvoyager</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131517949068668928/vid/avc1/1920x816/Jh5Bo0infPYxckF-.mp4">▶ 完整视频</a> · <a href="https://x.com/startvoyager/status/2131518901649637638">原帖</a> · <code>Blender+Voyager</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131537004789895168/vid/avc1/1440x1080/HAWQVhpBpF39tQHI.mp4"><img src="../../assets/previews/2131537082774700214.webp" width="100%" alt="与 Higgsfield 合作生成的城市"></a><br>
+<b>与 Higgsfield 合作生成的城市</b><br>
+<sub><a href="https://x.com/higgsfield_ai/status/2131537082774700214">@higgsfield_ai</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131537004789895168/vid/avc1/1440x1080/HAWQVhpBpF39tQHI.mp4">▶ 完整视频</a> · <a href="https://x.com/higgsfield_ai/status/2131537082774700214">原帖</a> · <code>Higgsfield+GPT</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4"><img src="../../assets/previews/2131507992092971384.webp" width="100%" alt="波尔图莱罗书店重建"></a><br>
+<b>波尔图莱罗书店重建</b><br>
+<sub><a href="https://x.com/janstevens/status/2131507992092971384">@janstevens</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4">▶ 完整视频</a> · <a href="https://x.com/janstevens/status/2131507992092971384">原帖</a> · <code>Blender</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131564764715499520/vid/avc1/1920x1080/etlmBbqOe0eiRv0s.mp4"><img src="../../assets/previews/2131565486416752714.webp" width="100%" alt="海上火箭回收模拟"></a><br>
+<b>海上火箭回收模拟</b><br>
+<sub><a href="https://x.com/xiaomovps/status/2131565486416752714">@xiaomovps</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131564764715499520/vid/avc1/1920x1080/etlmBbqOe0eiRv0s.mp4">▶ 完整视频</a> · <a href="https://x.com/xiaomovps/status/2131565486416752714">原帖</a> · <code>Simulation</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131618392230756352/vid/avc1/3840x2160/nNoSIEFWnOOk6Mhw.mp4"><img src="../../assets/previews/2131618510321385852.webp" width="100%" alt="班夫国家公园的莫兰特弯道"></a><br>
+<b>班夫国家公园的莫兰特弯道</b><br>
+<sub><a href="https://x.com/tokifyi/status/2131618510321385852">@tokifyi</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131618392230756352/vid/avc1/3840x2160/nNoSIEFWnOOk6Mhw.mp4">▶ 完整视频</a> · <a href="https://x.com/tokifyi/status/2131618510321385852">原帖</a> · <code>3D</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131524111059046400/vid/avc1/1920x1080/bDf91QIbq6fczcMk.mp4"><img src="../../assets/previews/2131524265325608977.webp" width="100%" alt="海盗船与旗帜动态测试"></a><br>
+<b>海盗船与旗帜动态测试</b><br>
+<sub><a href="https://x.com/datathot/status/2131524265325608977">@datathot</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131524111059046400/vid/avc1/1920x1080/bDf91QIbq6fczcMk.mp4">▶ 完整视频</a> · <a href="https://x.com/datathot/status/2131524265325608977">原帖</a> · <code>Benchmark</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131610677328666626/vid/avc1/1920x816/Egv1jPlSiQ0zjFPy.mp4"><img src="../../assets/previews/2131610725328293969.webp" width="100%" alt="图像与代码搭成的纸艺世界"></a><br>
+<b>图像与代码搭成的纸艺世界</b><br>
+<sub><a href="https://x.com/JIN21685260/status/2131610725328293969">@JIN21685260</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131610677328666626/vid/avc1/1920x816/Egv1jPlSiQ0zjFPy.mp4">▶ 完整视频</a> · <a href="https://x.com/JIN21685260/status/2131610725328293969">原帖</a> · <code>Three.js+Images</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131568497159462912/vid/avc1/1280x720/Hxq-Q1bMSKfIab80.mp4"><img src="../../assets/previews/2131568529304633470.webp" width="100%" alt="海上的严岛神社"></a><br>
+<b>海上的严岛神社</b><br>
+<sub><a href="https://x.com/Ayu_AI_0912/status/2131568529304633470">@Ayu_AI_0912</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131568497159462912/vid/avc1/1280x720/Hxq-Q1bMSKfIab80.mp4">▶ 完整视频</a> · <a href="https://x.com/Ayu_AI_0912/status/2131568529304633470">原帖</a> · <code>Blender</code>
+</td>
+<td colspan="2"></td>
 </tr>
 </table>
 

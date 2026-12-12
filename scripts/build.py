@@ -40,7 +40,7 @@ clips = [r for r in rows if 'video' in r]
 projects = [r for r in rows if 'video' not in r]
 assert len({r['media_id'] for r in clips}) == len(clips)
 assert all(r['video'].startswith('https://video.twimg.com/') and '/'+r['media_id']+'/' in r['video'] for r in clips)
-picks = ['sharifshameem','golovko_art','MrTacticalX','UniverseIce','_nilni','EthanAI_Lab']
+picks = ['mylifcc','leo114119','janstevens','sharifshameem','golovko_art','MrTacticalX','UniverseIce','_nilni','EthanAI_Lab']
 featured = [next(r for r in clips if r['author']==a) for a in picks]
 
 
@@ -84,7 +84,7 @@ for i,lang in enumerate(langs):
     project=tr('Project|项目|プロジェクト|프로젝트|Proyecto')
     kind=tr('Format|类型|形式|유형|Tipo')
     browse=tr('Browse by category|按创作方向浏览|分野から探す|분야별 탐색|Explorar por categoría')
-    start=tr('Editor’s picks|从这些作品开始|まずはこの6作|추천 작품|Selección')
+    start=tr('Editor’s picks|从这些作品开始|まずはこの9作|추천 작품|Selección')
     code=tr('Projects on GitHub|源码、实验与工具|GitHubプロジェクト|GitHub 프로젝트|Proyectos en GitHub')
     summary=tr('Explore a reconstructed city, play a rhythm game or listen to a score written in code.|走进重建的古城，玩一局太鼓游戏，听一首用代码写成的曲子。|古都を歩き、太鼓をたたき、コードで書かれた音楽に耳を傾けよう。|복원된 도시를 걷고 리듬 게임을 즐기며 코드로 만든 음악을 들어보세요.|Recorre una ciudad reconstruida, juega al ritmo del taiko o escucha música escrita en código.')
     intro=tr('VibeClip collects GPT-6.3 Astra creations, benchmarks and API applications. Click a preview to watch the full clip or open the post for the creator’s process.|VibeClip 整理的 GPT-6.3 Astra 创作案例、评测与 API 应用。点击动图观看完整演示，打开原帖查看作者的制作过程。|VibeClipが集めたGPT-6.3 Astraの作品、評価実験、API活用例。プレビューから全編へ、元投稿から制作過程へ進めます。|VibeClip이 모은 GPT-6.3 Astra 작품과 벤치마크, API 활용 사례입니다. 미리보기에서 전체 영상을, 원문에서 제작 과정을 확인하세요.|VibeClip reúne obras, pruebas y aplicaciones de la API de GPT-6.3 Astra. Abre la vista previa para ver el vídeo o la publicación para conocer el proceso.')

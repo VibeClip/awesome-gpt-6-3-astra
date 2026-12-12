@@ -1,4 +1,4 @@
-<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="https://github.com/VibeClip/awesome-gpt-6-3-astra/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/VibeClip/awesome-gpt-6-3-astra?style=flat"></a> <img alt="Cases" src="https://img.shields.io/badge/cases-67-18786f"></p>
+<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="https://github.com/VibeClip/awesome-gpt-6-3-astra/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/VibeClip/awesome-gpt-6-3-astra?style=flat"></a> <img alt="Cases" src="https://img.shields.io/badge/cases-110-18786f"></p>
 
 ![GPT-6.3 Astra](assets/cover.svg)
 
@@ -10,7 +10,7 @@
 
 VibeClipが集めたGPT-6.3 Astraの作品、評価実験、API活用例。プレビューから全編へ、元投稿から制作過程へ進めます。
 
-**67 件** · X × 57 · GitHub × 10 · [まずはこの6作](#featured) · [GitHubプロジェクト](#github-projects)
+**110 件** · X × 100 · GitHub × 10 · [まずはこの9作](#featured) · [GitHubプロジェクト](#github-projects)
 
 <a id="browse"></a>
 
@@ -18,18 +18,38 @@ VibeClipが集めたGPT-6.3 Astraの作品、評価実験、API活用例。プ�
 
 | 分野から探す | X | GitHub | Σ | 一覧 |
 | :--- | ---: | ---: | ---: | :--- |
-| [3Dと建築](#worlds) | 12 | 2 | **14** | [一覧 →](categories/ja/worlds.md) |
-| [ゲームとシミュレーション](#play) | 14 | 1 | **15** | [一覧 →](categories/ja/play.md) |
-| [映像とアニメーション](#film) | 18 | 1 | **19** | [一覧 →](categories/ja/film.md) |
-| [ウェブとデザイン](#web) | 2 | 2 | **4** | [一覧 →](categories/ja/web.md) |
-| [音楽と音響](#music) | 8 | 1 | **9** | [一覧 →](categories/ja/music.md) |
-| [ツールと分析](#tools) | 3 | 3 | **6** | [一覧 →](categories/ja/tools.md) |
+| [3Dと建築](#worlds) | 22 | 2 | **24** | [一覧 →](categories/ja/worlds.md) |
+| [ゲームとシミュレーション](#play) | 23 | 1 | **24** | [一覧 →](categories/ja/play.md) |
+| [映像とアニメーション](#film) | 31 | 1 | **32** | [一覧 →](categories/ja/film.md) |
+| [ウェブとデザイン](#web) | 5 | 2 | **7** | [一覧 →](categories/ja/web.md) |
+| [音楽と音響](#music) | 12 | 1 | **13** | [一覧 →](categories/ja/music.md) |
+| [ツールと分析](#tools) | 7 | 3 | **10** | [一覧 →](categories/ja/tools.md) |
 
 <a id="featured"></a>
 
-## まずはこの6作
+## まずはこの9作
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4"><img src="assets/previews/2131479165413245259.webp" width="100%" alt="27街区の重慶キューブ"></a><br>
+<b>27街区の重慶キューブ</b><br>
+<sub><a href="https://x.com/mylifcc/status/2131479165413245259">@mylifcc</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4">▶ 全編</a> · <a href="https://x.com/mylifcc/status/2131479165413245259">元投稿</a> · <code>Puzzle</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4"><img src="assets/previews/2131550852582371648.webp" width="100%" alt="マントをなびかせる子猫"></a><br>
+<b>マントをなびかせる子猫</b><br>
+<sub><a href="https://x.com/leo114119/status/2131550852582371648">@leo114119</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4">▶ 全編</a> · <a href="https://x.com/leo114119/status/2131550852582371648">元投稿</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4"><img src="assets/previews/2131507992092971384.webp" width="100%" alt="ポルトのレロ書店"></a><br>
+<b>ポルトのレロ書店</b><br>
+<sub><a href="https://x.com/janstevens/status/2131507992092971384">@janstevens</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4">▶ 全編</a> · <a href="https://x.com/janstevens/status/2131507992092971384">元投稿</a> · <code>Blender</code>
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4"><img src="assets/previews/2131470229683548483.gif" width="100%" alt="古写真から蘇るスートロ浴場"></a><br>
@@ -92,7 +112,7 @@ VibeClipが集めたGPT-6.3 Astraの作品、評価実験、API活用例。プ�
 
 <a id="worlds"></a>
 
-## [3Dと建築 · 14](categories/ja/worlds.md)
+## [3Dと建築 · 24](categories/ja/worlds.md)
 
 <table>
 <tr>
@@ -175,13 +195,82 @@ VibeClipが集めたGPT-6.3 Astraの作品、評価実験、API活用例。プ�
 <a href="https://video.twimg.com/amplify_video/2131614764598276096/vid/avc1/1920x1080/wAM7J4zoJBWDDAdy.mp4">▶ 全編</a> · <a href="https://x.com/mxllkm/status/2131614893031961028">元投稿</a> · <code>Three.js</code>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131610077198983168/vid/avc1/1344x640/Kr09eKd_7fk3s2Sn.mp4"><img src="assets/previews/2131610157524107356.webp" width="100%" alt="青から金に変わる噴射口"></a><br>
+<b>青から金に変わる噴射口</b><br>
+<sub><a href="https://x.com/roughneckactual/status/2131610157524107356">@roughneckactual</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131610077198983168/vid/avc1/1344x640/Kr09eKd_7fk3s2Sn.mp4">▶ 全編</a> · <a href="https://x.com/roughneckactual/status/2131610157524107356">元投稿</a> · <code>3D</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131578866322075648/vid/avc1/720x1280/7dX_Pjl2itoi8C1O.mp4"><img src="assets/previews/2131578988732822011.webp" width="100%" alt="Three.jsの立体アニメ"></a><br>
+<b>Three.jsの立体アニメ</b><br>
+<sub><a href="https://x.com/teknoding/status/2131578988732822011">@teknoding</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131578866322075648/vid/avc1/720x1280/7dX_Pjl2itoi8C1O.mp4">▶ 全編</a> · <a href="https://x.com/teknoding/status/2131578988732822011">元投稿</a> · <code>Three.js</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131517949068668928/vid/avc1/1920x816/Jh5Bo0infPYxckF-.mp4"><img src="assets/previews/2131518901649637638.webp" width="100%" alt="クラウドで描くポータル都市"></a><br>
+<b>クラウドで描くポータル都市</b><br>
+<sub><a href="https://x.com/startvoyager/status/2131518901649637638">@startvoyager</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131517949068668928/vid/avc1/1920x816/Jh5Bo0infPYxckF-.mp4">▶ 全編</a> · <a href="https://x.com/startvoyager/status/2131518901649637638">元投稿</a> · <code>Blender+Voyager</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131537004789895168/vid/avc1/1440x1080/HAWQVhpBpF39tQHI.mp4"><img src="assets/previews/2131537082774700214.webp" width="100%" alt="Higgsfieldと作る都市"></a><br>
+<b>Higgsfieldと作る都市</b><br>
+<sub><a href="https://x.com/higgsfield_ai/status/2131537082774700214">@higgsfield_ai</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131537004789895168/vid/avc1/1440x1080/HAWQVhpBpF39tQHI.mp4">▶ 全編</a> · <a href="https://x.com/higgsfield_ai/status/2131537082774700214">元投稿</a> · <code>Higgsfield+GPT</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4"><img src="assets/previews/2131507992092971384.webp" width="100%" alt="ポルトのレロ書店"></a><br>
+<b>ポルトのレロ書店</b><br>
+<sub><a href="https://x.com/janstevens/status/2131507992092971384">@janstevens</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4">▶ 全編</a> · <a href="https://x.com/janstevens/status/2131507992092971384">元投稿</a> · <code>Blender</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131564764715499520/vid/avc1/1920x1080/etlmBbqOe0eiRv0s.mp4"><img src="assets/previews/2131565486416752714.webp" width="100%" alt="洋上ロケット着陸"></a><br>
+<b>洋上ロケット着陸</b><br>
+<sub><a href="https://x.com/xiaomovps/status/2131565486416752714">@xiaomovps</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131564764715499520/vid/avc1/1920x1080/etlmBbqOe0eiRv0s.mp4">▶ 全編</a> · <a href="https://x.com/xiaomovps/status/2131565486416752714">元投稿</a> · <code>Simulation</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131618392230756352/vid/avc1/3840x2160/nNoSIEFWnOOk6Mhw.mp4"><img src="assets/previews/2131618510321385852.webp" width="100%" alt="バンフのモランツカーブ"></a><br>
+<b>バンフのモランツカーブ</b><br>
+<sub><a href="https://x.com/tokifyi/status/2131618510321385852">@tokifyi</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131618392230756352/vid/avc1/3840x2160/nNoSIEFWnOOk6Mhw.mp4">▶ 全編</a> · <a href="https://x.com/tokifyi/status/2131618510321385852">元投稿</a> · <code>3D</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131524111059046400/vid/avc1/1920x1080/bDf91QIbq6fczcMk.mp4"><img src="assets/previews/2131524265325608977.webp" width="100%" alt="海賊船と旗の動き"></a><br>
+<b>海賊船と旗の動き</b><br>
+<sub><a href="https://x.com/datathot/status/2131524265325608977">@datathot</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131524111059046400/vid/avc1/1920x1080/bDf91QIbq6fczcMk.mp4">▶ 全編</a> · <a href="https://x.com/datathot/status/2131524265325608977">元投稿</a> · <code>Benchmark</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131610677328666626/vid/avc1/1920x816/Egv1jPlSiQ0zjFPy.mp4"><img src="assets/previews/2131610725328293969.webp" width="100%" alt="画像とコードのペーパークラフト"></a><br>
+<b>画像とコードのペーパークラフト</b><br>
+<sub><a href="https://x.com/JIN21685260/status/2131610725328293969">@JIN21685260</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131610677328666626/vid/avc1/1920x816/Egv1jPlSiQ0zjFPy.mp4">▶ 全編</a> · <a href="https://x.com/JIN21685260/status/2131610725328293969">元投稿</a> · <code>Three.js+Images</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131568497159462912/vid/avc1/1280x720/Hxq-Q1bMSKfIab80.mp4"><img src="assets/previews/2131568529304633470.webp" width="100%" alt="厳島神社"></a><br>
+<b>厳島神社</b><br>
+<sub><a href="https://x.com/Ayu_AI_0912/status/2131568529304633470">@Ayu_AI_0912</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131568497159462912/vid/avc1/1280x720/Hxq-Q1bMSKfIab80.mp4">▶ 全編</a> · <a href="https://x.com/Ayu_AI_0912/status/2131568529304633470">元投稿</a> · <code>Blender</code>
+</td>
+<td colspan="2"></td>
+</tr>
 </table>
 
 [↑ 分野から探す](#browse) · [一覧 →](categories/ja/worlds.md)
 
 <a id="play"></a>
 
-## [ゲームとシミュレーション · 15](categories/ja/play.md)
+## [ゲームとシミュレーション · 24](categories/ja/play.md)
 
 <table>
 <tr>
@@ -278,6 +367,66 @@ VibeClipが集めたGPT-6.3 Astraの作品、評価実験、API活用例。プ�
 <sub><a href="https://x.com/meow2149/status/2131490628240625900">@meow2149</a> · 2026-12-11</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131487276123533312/vid/avc1/2940x1734/V1DskU-ipqO7n_q9.mp4">▶ 全編</a> · <a href="https://x.com/meow2149/status/2131490628240625900">元投稿</a> · <code>3D</code>
 </td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131549678298664960/vid/avc1/1080x1350/Zen5zqoHoZppV1bM.mp4"><img src="assets/previews/2131549890820071752.webp" width="100%" alt="宇宙ゲーム"></a><br>
+<b>宇宙ゲーム</b><br>
+<sub><a href="https://x.com/NoirOneX/status/2131549890820071752">@NoirOneX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131549678298664960/vid/avc1/1080x1350/Zen5zqoHoZppV1bM.mp4">▶ 全編</a> · <a href="https://x.com/NoirOneX/status/2131549890820071752">元投稿</a> · <code>Space</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131620339994038272/vid/avc1/1280x720/cWFcyDX8yr59EoDl.mp4"><img src="assets/previews/2131622002322465207.webp" width="100%" alt="8時間のMMO試作"></a><br>
+<b>8時間のMMO試作</b><br>
+<sub><a href="https://x.com/Emilianooo/status/2131622002322465207">@Emilianooo</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131620339994038272/vid/avc1/1280x720/cWFcyDX8yr59EoDl.mp4">▶ 全編</a> · <a href="https://x.com/Emilianooo/status/2131622002322465207">元投稿</a> · <code>MMO</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131619916104994816/vid/avc1/1180x720/6kSsd0ILtlyiXlfJ.mp4"><img src="assets/previews/2131620602406715506.webp" width="100%" alt="中継風テニスゲーム"></a><br>
+<b>中継風テニスゲーム</b><br>
+<sub><a href="https://x.com/Ahussain4/status/2131620602406715506">@Ahussain4</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131619916104994816/vid/avc1/1180x720/6kSsd0ILtlyiXlfJ.mp4">▶ 全編</a> · <a href="https://x.com/Ahussain4/status/2131620602406715506">元投稿</a> · <code>Sports</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131565564967477248/vid/avc1/1080x1080/U7gMKC_Ca119J4cR.mp4"><img src="assets/previews/2131565664620212403.webp" width="100%" alt="飛ぶ手をつかめ"></a><br>
+<b>飛ぶ手をつかめ</b><br>
+<sub><a href="https://x.com/derekshreds/status/2131565664620212403">@derekshreds</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131565564967477248/vid/avc1/1080x1080/U7gMKC_Ca119J4cR.mp4">▶ 全編</a> · <a href="https://x.com/derekshreds/status/2131565664620212403">元投稿</a> · <code>Arcade</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4"><img src="assets/previews/2131479165413245259.webp" width="100%" alt="27街区の重慶キューブ"></a><br>
+<b>27街区の重慶キューブ</b><br>
+<sub><a href="https://x.com/mylifcc/status/2131479165413245259">@mylifcc</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4">▶ 全編</a> · <a href="https://x.com/mylifcc/status/2131479165413245259">元投稿</a> · <code>Puzzle</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4"><img src="assets/previews/2131474253505573013.webp" width="100%" alt="Aftershockの破壊物理"></a><br>
+<b>Aftershockの破壊物理</b><br>
+<sub><a href="https://x.com/mattshumer_/status/2131474253505573013">@mattshumer_</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4">▶ 全編</a> · <a href="https://x.com/mattshumer_/status/2131474253505573013">元投稿</a> · <code>Physics</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131606050034139137/vid/avc1/1624x1080/5ch8SYirmC1clutL.mp4"><img src="assets/previews/2131606697664000172.webp" width="100%" alt="イメージ画から作るお菓子のレース"></a><br>
+<b>イメージ画から作るお菓子のレース</b><br>
+<sub><a href="https://x.com/akokoi1/status/2131606697664000172">@akokoi1</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131606050034139137/vid/avc1/1624x1080/5ch8SYirmC1clutL.mp4">▶ 全編</a> · <a href="https://x.com/akokoi1/status/2131606697664000172">元投稿</a> · <code>3D</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131559140782649344/vid/avc1/1920x1080/DkId95rNQr3DCiaW.mp4"><img src="assets/previews/2131559216179769812.webp" width="100%" alt="レースゲーム初期版"></a><br>
+<b>レースゲーム初期版</b><br>
+<sub><a href="https://x.com/Famingg1/status/2131559216179769812">@Famingg1</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131559140782649344/vid/avc1/1920x1080/DkId95rNQr3DCiaW.mp4">▶ 全編</a> · <a href="https://x.com/Famingg1/status/2131559216179769812">元投稿</a> · <code>Racing</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131576394237030400/vid/avc1/2340x1494/rSWjgqBUCwtkNugB.mp4"><img src="assets/previews/2131577916769362210.webp" width="100%" alt="水上機の離着陸ゲーム"></a><br>
+<b>水上機の離着陸ゲーム</b><br>
+<sub><a href="https://x.com/qingzhoucloud/status/2131577916769362210">@qingzhoucloud</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131576394237030400/vid/avc1/2340x1494/rSWjgqBUCwtkNugB.mp4">▶ 全編</a> · <a href="https://x.com/qingzhoucloud/status/2131577916769362210">元投稿</a> · <code>Simulation</code>
+</td>
 <td colspan="1"></td>
 </tr>
 </table>
@@ -286,7 +435,7 @@ VibeClipが集めたGPT-6.3 Astraの作品、評価実験、API活用例。プ�
 
 <a id="film"></a>
 
-## [映像とアニメーション · 19](categories/ja/film.md)
+## [映像とアニメーション · 32](categories/ja/film.md)
 
 <table>
 <tr>
@@ -410,13 +559,103 @@ VibeClipが集めたGPT-6.3 Astraの作品、評価実験、API活用例。プ�
 <a href="https://video.twimg.com/amplify_video/2131551683373154304/vid/avc1/1920x800/rUpFEyLuV61Izm9u.mp4">▶ 全編</a> · <a href="https://x.com/edgarasben/status/2131551732341903463">元投稿</a> · <code>Code</code>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131619719321108480/vid/avc1/3840x2160/wKVcYaq-hSmIh6Qx.mp4"><img src="assets/previews/2131621136991650046.webp" width="100%" alt="龍に乗るペリカン"></a><br>
+<b>龍に乗るペリカン</b><br>
+<sub><a href="https://x.com/Mileson07/status/2131621136991650046">@Mileson07</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131619719321108480/vid/avc1/3840x2160/wKVcYaq-hSmIh6Qx.mp4">▶ 全編</a> · <a href="https://x.com/Mileson07/status/2131621136991650046">元投稿</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4"><img src="assets/previews/2131550852582371648.webp" width="100%" alt="マントをなびかせる子猫"></a><br>
+<b>マントをなびかせる子猫</b><br>
+<sub><a href="https://x.com/leo114119/status/2131550852582371648">@leo114119</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131523511739146240/vid/avc1/654x370/eAVMFe_BFKEZsAKu.mp4">▶ 全編</a> · <a href="https://x.com/leo114119/status/2131550852582371648">元投稿</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131564898283081728/vid/avc1/1080x1350/giYfWl7l3a-TO6Vj.mp4"><img src="assets/previews/2131566922101842032.webp" width="100%" alt="始皇帝と子供用遊具"></a><br>
+<b>始皇帝と子供用遊具</b><br>
+<sub><a href="https://x.com/mind2one/status/2131566922101842032">@mind2one</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131564898283081728/vid/avc1/1080x1350/giYfWl7l3a-TO6Vj.mp4">▶ 全編</a> · <a href="https://x.com/mind2one/status/2131566922101842032">元投稿</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131621475732033536/vid/avc1/1920x1080/3vuMXwRTp5A2KMz-.mp4"><img src="assets/previews/2131622404048957881.webp" width="100%" alt="Schematicの紹介映像"></a><br>
+<b>Schematicの紹介映像</b><br>
+<sub><a href="https://x.com/BethStachenfeld/status/2131622404048957881">@BethStachenfeld</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131621475732033536/vid/avc1/1920x1080/3vuMXwRTp5A2KMz-.mp4">▶ 全編</a> · <a href="https://x.com/BethStachenfeld/status/2131622404048957881">元投稿</a> · <code>Product</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131504210739187712/vid/avc1/1920x1080/UIkfEqHQmv6k1CZL.mp4"><img src="assets/previews/2131504297292771449.webp" width="100%" alt="Hyperframeの初回出力"></a><br>
+<b>Hyperframeの初回出力</b><br>
+<sub><a href="https://x.com/tsyn18/status/2131504297292771449">@tsyn18</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131504210739187712/vid/avc1/1920x1080/UIkfEqHQmv6k1CZL.mp4">▶ 全編</a> · <a href="https://x.com/tsyn18/status/2131504297292771449">元投稿</a> · <code>Hyperframe</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131583450968903680/vid/avc1/3840x2160/MUF5vWex3a_idN2r.mp4"><img src="assets/previews/2131623833605914732.webp" width="100%" alt="ブラックホールへの落下"></a><br>
+<b>ブラックホールへの落下</b><br>
+<sub><a href="https://x.com/FatFishAIWorld/status/2131623833605914732">@FatFishAIWorld</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131583450968903680/vid/avc1/3840x2160/MUF5vWex3a_idN2r.mp4">▶ 全編</a> · <a href="https://x.com/FatFishAIWorld/status/2131623833605914732">元投稿</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131539323287932928/vid/avc1/1280x720/NLd2GiL9vk_J8lR6.mp4"><img src="assets/previews/2131541012703248596.webp" width="100%" alt="コードで描くアニメ"></a><br>
+<b>コードで描くアニメ</b><br>
+<sub><a href="https://x.com/chrysanthemumXX/status/2131541012703248596">@chrysanthemumXX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131539323287932928/vid/avc1/1280x720/NLd2GiL9vk_J8lR6.mp4">▶ 全編</a> · <a href="https://x.com/chrysanthemumXX/status/2131541012703248596">元投稿</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131622912734171136/vid/avc1/1920x1080/FOMsUpXAdPfc_DwJ.mp4"><img src="assets/previews/2131623413311812087.webp" width="100%" alt="ダンブルちゃんとデビちゃん"></a><br>
+<b>ダンブルちゃんとデビちゃん</b><br>
+<sub><a href="https://x.com/dansanburu/status/2131623413311812087">@dansanburu</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131622912734171136/vid/avc1/1920x1080/FOMsUpXAdPfc_DwJ.mp4">▶ 全編</a> · <a href="https://x.com/dansanburu/status/2131623413311812087">元投稿</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131538177127276544/vid/avc1/1080x1350/Gd9HFlRfJfYNSgtt.mp4"><img src="assets/previews/2131538199503880576.webp" width="100%" alt="自著の紹介動画"></a><br>
+<b>自著の紹介動画</b><br>
+<sub><a href="https://x.com/shields_pikes/status/2131538199503880576">@shields_pikes</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131538177127276544/vid/avc1/1080x1350/Gd9HFlRfJfYNSgtt.mp4">▶ 全編</a> · <a href="https://x.com/shields_pikes/status/2131538199503880576">元投稿</a> · <code>Book</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567322465013760/vid/avc1/1920x1080/7lMoNeFnyZ2yi-98.mp4"><img src="assets/previews/2131567438164848922.webp" width="100%" alt="宮殿を自転車で巡る"></a><br>
+<b>宮殿を自転車で巡る</b><br>
+<sub><a href="https://x.com/NoraBestAI/status/2131567438164848922">@NoraBestAI</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567322465013760/vid/avc1/1920x1080/7lMoNeFnyZ2yi-98.mp4">▶ 全編</a> · <a href="https://x.com/NoraBestAI/status/2131567438164848922">元投稿</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4"><img src="assets/previews/2131579293029597259.webp" width="100%" alt="C++で描く全19カット"></a><br>
+<b>C++で描く全19カット</b><br>
+<sub><a href="https://x.com/studio_yebisu/status/2131579293029597259">@studio_yebisu</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4">▶ 全編</a> · <a href="https://x.com/studio_yebisu/status/2131579293029597259">元投稿</a> · <code>C++</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567881817108480/vid/avc1/2160x1080/wPca4lEfsvlMrIKd.mp4"><img src="assets/previews/2131567982744903925.webp" width="100%" alt="テーマ自由の実験アニメ"></a><br>
+<b>テーマ自由の実験アニメ</b><br>
+<sub><a href="https://x.com/bdmarotta/status/2131567982744903925">@bdmarotta</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567881817108480/vid/avc1/2160x1080/wPca4lEfsvlMrIKd.mp4">▶ 全編</a> · <a href="https://x.com/bdmarotta/status/2131567982744903925">元投稿</a> · <code>Motion</code>
+<details><summary>📝 Prompt</summary>make an experimental animation. your choice on content. just show me the wildest and most interesting limits of what you can do</details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131553657560715264/vid/avc1/1920x1080/jcRs1jV4Fig0n4DI.mp4"><img src="assets/previews/2131553749780906293.webp" width="100%" alt="砂絵で見る米国の250年"></a><br>
+<b>砂絵で見る米国の250年</b><br>
+<sub><a href="https://x.com/Michaelzsguo/status/2131553749780906293">@Michaelzsguo</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131553657560715264/vid/avc1/1920x1080/jcRs1jV4Fig0n4DI.mp4">▶ 全編</a> · <a href="https://x.com/Michaelzsguo/status/2131553749780906293">元投稿</a> · <code>Code</code>
+</td>
+<td colspan="2"></td>
+</tr>
 </table>
 
 [↑ 分野から探す](#browse) · [一覧 →](categories/ja/film.md)
 
 <a id="web"></a>
 
-## [ウェブとデザイン · 4](categories/ja/web.md)
+## [ウェブとデザイン · 7](categories/ja/web.md)
 
 <table>
 <tr>
@@ -432,6 +671,26 @@ VibeClipが集めたGPT-6.3 Astraの作品、評価実験、API活用例。プ�
 <sub><a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631">@AYUSHKUMAR82274</a> · 2026-12-11</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131510446377295872/vid/avc1/2202x1080/19Dpchu6oj_R4Hkg.mp4">▶ 全編</a> · <a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631">元投稿</a> · <code>UI</code>
 </td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131619615864401920/vid/avc1/1320x2868/mJzDrRig_5NVKr3c.mp4"><img src="assets/previews/2131619679534010583.webp" width="100%" alt="アプリの初回案内"></a><br>
+<b>アプリの初回案内</b><br>
+<sub><a href="https://x.com/turingou/status/2131619679534010583">@turingou</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131619615864401920/vid/avc1/1320x2868/mJzDrRig_5NVKr3c.mp4">▶ 全編</a> · <a href="https://x.com/turingou/status/2131619679534010583">元投稿</a> · <code>UI</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131591070907785217/vid/avc1/1528x1474/oWoTCc6wYbPUhBW9.mp4"><img src="assets/previews/2131591495086186769.webp" width="100%" alt="HTMLひとつで作るラバランプ"></a><br>
+<b>HTMLひとつで作るラバランプ</b><br>
+<sub><a href="https://x.com/Ashishx29/status/2131591495086186769">@Ashishx29</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131591070907785217/vid/avc1/1528x1474/oWoTCc6wYbPUhBW9.mp4">▶ 全編</a> · <a href="https://x.com/Ashishx29/status/2131591495086186769">元投稿</a> · <code>HTML</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2130972709987504128/vid/avc1/1600x1080/k7cXWCYvVaY8k5Rj.mp4"><img src="assets/previews/2131550243976298762.webp" width="100%" alt="ウェブのファーストビュー"></a><br>
+<b>ウェブのファーストビュー</b><br>
+<sub><a href="https://x.com/heyyashd/status/2131550243976298762">@heyyashd</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2130972709987504128/vid/avc1/1600x1080/k7cXWCYvVaY8k5Rj.mp4">▶ 全編</a> · <a href="https://x.com/heyyashd/status/2131550243976298762">元投稿</a> · <code>UI</code>
+</td>
 <td colspan="1"></td>
 </tr>
 </table>
@@ -440,7 +699,7 @@ VibeClipが集めたGPT-6.3 Astraの作品、評価実験、API活用例。プ�
 
 <a id="music"></a>
 
-## [音楽と音響 · 9](categories/ja/music.md)
+## [音楽と音響 · 13](categories/ja/music.md)
 
 <table>
 <tr>
@@ -497,7 +756,32 @@ VibeClipが集めたGPT-6.3 Astraの作品、評価実験、API活用例。プ�
 <sub><a href="https://x.com/MrTacticalX/status/2131573789582631280">@MrTacticalX</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131573014202335233/vid/avc1/1080x1350/791JYwaqENDcu9cl.mp4">▶ 全編</a> · <a href="https://x.com/MrTacticalX/status/2131573789582631280">元投稿</a> · <code>Blender</code>
 </td>
-<td colspan="1"></td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131522319260819456/vid/avc1/3840x2160/F8JNaTR82KtX6FY_.mp4"><img src="assets/previews/2131522474248642570.webp" width="100%" alt="一言から生まれたダブステップ"></a><br>
+<b>一言から生まれたダブステップ</b><br>
+<sub><a href="https://x.com/julianallchin/status/2131522474248642570">@julianallchin</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131522319260819456/vid/avc1/3840x2160/F8JNaTR82KtX6FY_.mp4">▶ 全編</a> · <a href="https://x.com/julianallchin/status/2131522474248642570">元投稿</a> · <code>Audio</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131524483324256256/vid/avc1/3840x2160/2rApxVlJK0GhXU2Y.mp4"><img src="assets/previews/2131525452095230302.webp" width="100%" alt="Sunoでクリスマス曲を編曲"></a><br>
+<b>Sunoでクリスマス曲を編曲</b><br>
+<sub><a href="https://x.com/minchoi/status/2131525452095230302">@minchoi</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131524483324256256/vid/avc1/3840x2160/2rApxVlJK0GhXU2Y.mp4">▶ 全編</a> · <a href="https://x.com/minchoi/status/2131525452095230302">元投稿</a> · <code>Suno+GPT</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567027060174848/vid/avc1/1920x1080/W8TJ2EIxVj7lyVoI.mp4"><img src="assets/previews/2131567149768741157.webp" width="100%" alt="コードで作る波とカモメと鐘の音"></a><br>
+<b>コードで作る波とカモメと鐘の音</b><br>
+<sub><a href="https://x.com/GodanLeeX/status/2131567149768741157">@GodanLeeX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567027060174848/vid/avc1/1920x1080/W8TJ2EIxVj7lyVoI.mp4">▶ 全編</a> · <a href="https://x.com/GodanLeeX/status/2131567149768741157">元投稿</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131605743451435008/vid/avc1/1920x1080/7BUjTG7dPzX4ZClI.mp4"><img src="assets/previews/2131606258474188871.webp" width="100%" alt="音楽に合わせたからくり装置"></a><br>
+<b>音楽に合わせたからくり装置</b><br>
+<sub><a href="https://x.com/midori_tatsuta/status/2131606258474188871">@midori_tatsuta</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131605743451435008/vid/avc1/1920x1080/7BUjTG7dPzX4ZClI.mp4">▶ 全編</a> · <a href="https://x.com/midori_tatsuta/status/2131606258474188871">元投稿</a> · <code>Three.js</code>
+</td>
 </tr>
 </table>
 
@@ -505,7 +789,7 @@ VibeClipが集めたGPT-6.3 Astraの作品、評価実験、API活用例。プ�
 
 <a id="tools"></a>
 
-## [ツールと分析 · 6](categories/ja/tools.md)
+## [ツールと分析 · 10](categories/ja/tools.md)
 
 <table>
 <tr>
@@ -527,6 +811,35 @@ VibeClipが集めたGPT-6.3 Astraの作品、評価実験、API活用例。プ�
 <sub><a href="https://x.com/Oceanswave/status/2131572876230918421">@Oceanswave</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131572582583238656/vid/avc1/1920x1080/pU4zraY4KAtq6rEl.mp4">▶ 全編</a> · <a href="https://x.com/Oceanswave/status/2131572876230918421">元投稿</a> · <code>Video</code>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131572651424632832/vid/avc1/1080x1920/OatZcSgZBqyVkAbY.mp4"><img src="assets/previews/2131572850314342853.webp" width="100%" alt="定点映像で個人別に運動回数を集計"></a><br>
+<b>定点映像で個人別に運動回数を集計</b><br>
+<sub><a href="https://x.com/LeoTohyama/status/2131572850314342853">@LeoTohyama</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131572651424632832/vid/avc1/1080x1920/OatZcSgZBqyVkAbY.mp4">▶ 全編</a> · <a href="https://x.com/LeoTohyama/status/2131572850314342853">元投稿</a> · <code>Video</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131622606285709313/vid/avc1/720x1280/mJVQqJqpM8YD6hvm.mp4"><img src="assets/previews/2131622664779554840.webp" width="100%" alt="棒人間でダンスを再現"></a><br>
+<b>棒人間でダンスを再現</b><br>
+<sub><a href="https://x.com/Poyon3taivas/status/2131622664779554840">@Poyon3taivas</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131622606285709313/vid/avc1/720x1280/mJVQqJqpM8YD6hvm.mp4">▶ 全編</a> · <a href="https://x.com/Poyon3taivas/status/2131622664779554840">元投稿</a> · <code>Video</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131617429881311232/vid/avc1/1080x1080/oz2DJsjh2zcCbONo.mp4"><img src="assets/previews/2131618671529545786.webp" width="100%" alt="一枚の画像から描画過程を再現"></a><br>
+<b>一枚の画像から描画過程を再現</b><br>
+<sub><a href="https://x.com/hzxuang/status/2131618671529545786">@hzxuang</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131617429881311232/vid/avc1/1080x1080/oz2DJsjh2zcCbONo.mp4">▶ 全編</a> · <a href="https://x.com/hzxuang/status/2131618671529545786">元投稿</a> · <code>Drawing</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131582771663360000/vid/avc1/1920x1080/_XryfU_bwtfM49z9.mp4"><img src="assets/previews/2131582952773751227.webp" width="100%" alt="動画から中国語字幕を生成"></a><br>
+<b>動画から中国語字幕を生成</b><br>
+<sub><a href="https://x.com/aitoutiao/status/2131582952773751227">@aitoutiao</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131582771663360000/vid/avc1/1920x1080/_XryfU_bwtfM49z9.mp4">▶ 全編</a> · <a href="https://x.com/aitoutiao/status/2131582952773751227">元投稿</a> · <code>Video</code>
+</td>
+<td colspan="2"></td>
 </tr>
 </table>
 

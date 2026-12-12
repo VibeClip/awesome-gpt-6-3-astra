@@ -1,6 +1,6 @@
 [← Awesome GPT-6.3 Astra](../../README.ko.md#browse)
 
-# 3D와 건축 · 14
+# 3D와 건축 · 24
 
 | 프로젝트 | GitHub | 유형 |
 | :--- | :--- | :--- |
@@ -87,6 +87,75 @@
 <sub><a href="https://x.com/mxllkm/status/2131614893031961028">@mxllkm</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131614764598276096/vid/avc1/1920x1080/wAM7J4zoJBWDDAdy.mp4">▶ 전체 영상</a> · <a href="https://x.com/mxllkm/status/2131614893031961028">원문</a> · <code>Three.js</code>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131610077198983168/vid/avc1/1344x640/Kr09eKd_7fk3s2Sn.mp4"><img src="../../assets/previews/2131610157524107356.webp" width="100%" alt="파란빛에서 금빛으로 바뀌는 노즐"></a><br>
+<b>파란빛에서 금빛으로 바뀌는 노즐</b><br>
+<sub><a href="https://x.com/roughneckactual/status/2131610157524107356">@roughneckactual</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131610077198983168/vid/avc1/1344x640/Kr09eKd_7fk3s2Sn.mp4">▶ 전체 영상</a> · <a href="https://x.com/roughneckactual/status/2131610157524107356">원문</a> · <code>3D</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131578866322075648/vid/avc1/720x1280/7dX_Pjl2itoi8C1O.mp4"><img src="../../assets/previews/2131578988732822011.webp" width="100%" alt="Three.js 입체 애니메이션"></a><br>
+<b>Three.js 입체 애니메이션</b><br>
+<sub><a href="https://x.com/teknoding/status/2131578988732822011">@teknoding</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131578866322075648/vid/avc1/720x1280/7dX_Pjl2itoi8C1O.mp4">▶ 전체 영상</a> · <a href="https://x.com/teknoding/status/2131578988732822011">원문</a> · <code>Three.js</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131517949068668928/vid/avc1/1920x816/Jh5Bo0infPYxckF-.mp4"><img src="../../assets/previews/2131518901649637638.webp" width="100%" alt="클라우드로 렌더링한 포털 도시"></a><br>
+<b>클라우드로 렌더링한 포털 도시</b><br>
+<sub><a href="https://x.com/startvoyager/status/2131518901649637638">@startvoyager</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131517949068668928/vid/avc1/1920x816/Jh5Bo0infPYxckF-.mp4">▶ 전체 영상</a> · <a href="https://x.com/startvoyager/status/2131518901649637638">원문</a> · <code>Blender+Voyager</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131537004789895168/vid/avc1/1440x1080/HAWQVhpBpF39tQHI.mp4"><img src="../../assets/previews/2131537082774700214.webp" width="100%" alt="Higgsfield로 구현한 도시"></a><br>
+<b>Higgsfield로 구현한 도시</b><br>
+<sub><a href="https://x.com/higgsfield_ai/status/2131537082774700214">@higgsfield_ai</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131537004789895168/vid/avc1/1440x1080/HAWQVhpBpF39tQHI.mp4">▶ 전체 영상</a> · <a href="https://x.com/higgsfield_ai/status/2131537082774700214">원문</a> · <code>Higgsfield+GPT</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4"><img src="../../assets/previews/2131507992092971384.webp" width="100%" alt="포르투 렐루 서점"></a><br>
+<b>포르투 렐루 서점</b><br>
+<sub><a href="https://x.com/janstevens/status/2131507992092971384">@janstevens</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131507306273587200/vid/avc1/1920x1080/VsbWNJ7_gpDEfGii.mp4">▶ 전체 영상</a> · <a href="https://x.com/janstevens/status/2131507992092971384">원문</a> · <code>Blender</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131564764715499520/vid/avc1/1920x1080/etlmBbqOe0eiRv0s.mp4"><img src="../../assets/previews/2131565486416752714.webp" width="100%" alt="해상 로켓 착륙"></a><br>
+<b>해상 로켓 착륙</b><br>
+<sub><a href="https://x.com/xiaomovps/status/2131565486416752714">@xiaomovps</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131564764715499520/vid/avc1/1920x1080/etlmBbqOe0eiRv0s.mp4">▶ 전체 영상</a> · <a href="https://x.com/xiaomovps/status/2131565486416752714">원문</a> · <code>Simulation</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131618392230756352/vid/avc1/3840x2160/nNoSIEFWnOOk6Mhw.mp4"><img src="../../assets/previews/2131618510321385852.webp" width="100%" alt="밴프의 모란트 커브"></a><br>
+<b>밴프의 모란트 커브</b><br>
+<sub><a href="https://x.com/tokifyi/status/2131618510321385852">@tokifyi</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131618392230756352/vid/avc1/3840x2160/nNoSIEFWnOOk6Mhw.mp4">▶ 전체 영상</a> · <a href="https://x.com/tokifyi/status/2131618510321385852">원문</a> · <code>3D</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131524111059046400/vid/avc1/1920x1080/bDf91QIbq6fczcMk.mp4"><img src="../../assets/previews/2131524265325608977.webp" width="100%" alt="해적선과 깃발 움직임"></a><br>
+<b>해적선과 깃발 움직임</b><br>
+<sub><a href="https://x.com/datathot/status/2131524265325608977">@datathot</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131524111059046400/vid/avc1/1920x1080/bDf91QIbq6fczcMk.mp4">▶ 전체 영상</a> · <a href="https://x.com/datathot/status/2131524265325608977">원문</a> · <code>Benchmark</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131610677328666626/vid/avc1/1920x816/Egv1jPlSiQ0zjFPy.mp4"><img src="../../assets/previews/2131610725328293969.webp" width="100%" alt="이미지와 코드로 만든 종이 세상"></a><br>
+<b>이미지와 코드로 만든 종이 세상</b><br>
+<sub><a href="https://x.com/JIN21685260/status/2131610725328293969">@JIN21685260</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131610677328666626/vid/avc1/1920x816/Egv1jPlSiQ0zjFPy.mp4">▶ 전체 영상</a> · <a href="https://x.com/JIN21685260/status/2131610725328293969">원문</a> · <code>Three.js+Images</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131568497159462912/vid/avc1/1280x720/Hxq-Q1bMSKfIab80.mp4"><img src="../../assets/previews/2131568529304633470.webp" width="100%" alt="이쓰쿠시마 신사"></a><br>
+<b>이쓰쿠시마 신사</b><br>
+<sub><a href="https://x.com/Ayu_AI_0912/status/2131568529304633470">@Ayu_AI_0912</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131568497159462912/vid/avc1/1280x720/Hxq-Q1bMSKfIab80.mp4">▶ 전체 영상</a> · <a href="https://x.com/Ayu_AI_0912/status/2131568529304633470">원문</a> · <code>Blender</code>
+</td>
+<td colspan="2"></td>
 </tr>
 </table>
 

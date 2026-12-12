@@ -1,6 +1,6 @@
 [← Awesome GPT-6.3 Astra](../../README.ko.md#browse)
 
-# 음악과 소리 · 9
+# 음악과 소리 · 13
 
 | 프로젝트 | GitHub | 유형 |
 | :--- | :--- | :--- |
@@ -61,7 +61,32 @@
 <sub><a href="https://x.com/MrTacticalX/status/2131573789582631280">@MrTacticalX</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131573014202335233/vid/avc1/1080x1350/791JYwaqENDcu9cl.mp4">▶ 전체 영상</a> · <a href="https://x.com/MrTacticalX/status/2131573789582631280">원문</a> · <code>Blender</code>
 </td>
-<td colspan="1"></td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131522319260819456/vid/avc1/3840x2160/F8JNaTR82KtX6FY_.mp4"><img src="../../assets/previews/2131522474248642570.webp" width="100%" alt="한 문장으로 만든 덥스텝"></a><br>
+<b>한 문장으로 만든 덥스텝</b><br>
+<sub><a href="https://x.com/julianallchin/status/2131522474248642570">@julianallchin</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131522319260819456/vid/avc1/3840x2160/F8JNaTR82KtX6FY_.mp4">▶ 전체 영상</a> · <a href="https://x.com/julianallchin/status/2131522474248642570">원문</a> · <code>Audio</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131524483324256256/vid/avc1/3840x2160/2rApxVlJK0GhXU2Y.mp4"><img src="../../assets/previews/2131525452095230302.webp" width="100%" alt="Suno로 편곡한 크리스마스 곡"></a><br>
+<b>Suno로 편곡한 크리스마스 곡</b><br>
+<sub><a href="https://x.com/minchoi/status/2131525452095230302">@minchoi</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131524483324256256/vid/avc1/3840x2160/2rApxVlJK0GhXU2Y.mp4">▶ 전체 영상</a> · <a href="https://x.com/minchoi/status/2131525452095230302">원문</a> · <code>Suno+GPT</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131567027060174848/vid/avc1/1920x1080/W8TJ2EIxVj7lyVoI.mp4"><img src="../../assets/previews/2131567149768741157.webp" width="100%" alt="코드로 합성한 파도와 갈매기와 종소리"></a><br>
+<b>코드로 합성한 파도와 갈매기와 종소리</b><br>
+<sub><a href="https://x.com/GodanLeeX/status/2131567149768741157">@GodanLeeX</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131567027060174848/vid/avc1/1920x1080/W8TJ2EIxVj7lyVoI.mp4">▶ 전체 영상</a> · <a href="https://x.com/GodanLeeX/status/2131567149768741157">원문</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131605743451435008/vid/avc1/1920x1080/7BUjTG7dPzX4ZClI.mp4"><img src="../../assets/previews/2131606258474188871.webp" width="100%" alt="음악에 맞춘 연쇄 장치"></a><br>
+<b>음악에 맞춘 연쇄 장치</b><br>
+<sub><a href="https://x.com/midori_tatsuta/status/2131606258474188871">@midori_tatsuta</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131605743451435008/vid/avc1/1920x1080/7BUjTG7dPzX4ZClI.mp4">▶ 전체 영상</a> · <a href="https://x.com/midori_tatsuta/status/2131606258474188871">원문</a> · <code>Three.js</code>
+</td>
 </tr>
 </table>
 

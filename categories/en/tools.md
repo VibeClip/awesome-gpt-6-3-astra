@@ -1,6 +1,6 @@
 [← Awesome GPT-6.3 Astra](../../README.md#browse)
 
-# Tools & analysis · 6
+# Tools & analysis · 10
 
 | Project | GitHub | Format |
 | :--- | :--- | :--- |
@@ -28,6 +28,35 @@
 <sub><a href="https://x.com/Oceanswave/status/2131572876230918421">@Oceanswave</a> · 2026-12-12</sub><br>
 <a href="https://video.twimg.com/amplify_video/2131572582583238656/vid/avc1/1920x1080/pU4zraY4KAtq6rEl.mp4">▶ Full video</a> · <a href="https://x.com/Oceanswave/status/2131572876230918421">Post</a> · <code>Video</code>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131572651424632832/vid/avc1/1080x1920/OatZcSgZBqyVkAbY.mp4"><img src="../../assets/previews/2131572850314342853.webp" width="100%" alt="Counting exercise reps per person on video"></a><br>
+<b>Counting exercise reps per person on video</b><br>
+<sub><a href="https://x.com/LeoTohyama/status/2131572850314342853">@LeoTohyama</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131572651424632832/vid/avc1/1080x1920/OatZcSgZBqyVkAbY.mp4">▶ Full video</a> · <a href="https://x.com/LeoTohyama/status/2131572850314342853">Post</a> · <code>Video</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131622606285709313/vid/avc1/720x1280/mJVQqJqpM8YD6hvm.mp4"><img src="../../assets/previews/2131622664779554840.webp" width="100%" alt="Tracing a dance with stick figures"></a><br>
+<b>Tracing a dance with stick figures</b><br>
+<sub><a href="https://x.com/Poyon3taivas/status/2131622664779554840">@Poyon3taivas</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131622606285709313/vid/avc1/720x1280/mJVQqJqpM8YD6hvm.mp4">▶ Full video</a> · <a href="https://x.com/Poyon3taivas/status/2131622664779554840">Post</a> · <code>Video</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131617429881311232/vid/avc1/1080x1080/oz2DJsjh2zcCbONo.mp4"><img src="../../assets/previews/2131618671529545786.webp" width="100%" alt="Replaying a drawing from one image"></a><br>
+<b>Replaying a drawing from one image</b><br>
+<sub><a href="https://x.com/hzxuang/status/2131618671529545786">@hzxuang</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131617429881311232/vid/avc1/1080x1080/oz2DJsjh2zcCbONo.mp4">▶ Full video</a> · <a href="https://x.com/hzxuang/status/2131618671529545786">Post</a> · <code>Drawing</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131582771663360000/vid/avc1/1920x1080/_XryfU_bwtfM49z9.mp4"><img src="../../assets/previews/2131582952773751227.webp" width="100%" alt="Chinese subtitles from video"></a><br>
+<b>Chinese subtitles from video</b><br>
+<sub><a href="https://x.com/aitoutiao/status/2131582952773751227">@aitoutiao</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131582771663360000/vid/avc1/1920x1080/_XryfU_bwtfM49z9.mp4">▶ Full video</a> · <a href="https://x.com/aitoutiao/status/2131582952773751227">Post</a> · <code>Video</code>
+</td>
+<td colspan="2"></td>
 </tr>
 </table>
 
