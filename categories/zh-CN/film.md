@@ -1,19 +1,133 @@
-# 影像与动画 · 2
+[← Awesome GPT-6.3 Astra](../../README.zh-CN.md#browse)
 
-[← Awesome GPT-6.3 Astra](../../README.zh-CN.md)
+# 影像与动画 · 19
 
-### [结合音视频反馈反复调整的 3D 短片](https://x.com/pvncher/status/2131468714155622405)
+| 项目 | GitHub | 类型 |
+| :--- | :--- | :--- |
+| [东京塔下的夏日，25 个镜头](https://github.com/hirominemoto/astra6-3-tokyotower) | [hirominemoto](https://github.com/hirominemoto/astra6-3-tokyotower) | `Python` |
 
-pvncher · X
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131466233220300800/vid/avc1/1920x1080/lo6gdO70p-H99Kf4.mp4"><img src="../../assets/previews/2131468714155622405.gif" width="100%" alt="结合音视频反馈反复调整的 3D 短片"></a><br>
+<b>结合音视频反馈反复调整的 3D 短片</b><br>
+<sub><a href="https://x.com/pvncher/status/2131468714155622405">@pvncher</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131466233220300800/vid/avc1/1920x1080/lo6gdO70p-H99Kf4.mp4">▶ 完整视频</a> · <a href="https://x.com/pvncher/status/2131468714155622405">原帖</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131474850430803968/vid/avc1/3840x2160/L6apaRaLcaEkwkj8.mp4"><img src="../../assets/previews/2131482130106773628.gif" width="100%" alt="早期概念演示，七帖系列第一段"></a><br>
+<b>早期概念演示，七帖系列第一段</b><br>
+<sub><a href="https://x.com/davis7/status/2131482130106773628">@davis7</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131474850430803968/vid/avc1/3840x2160/L6apaRaLcaEkwkj8.mp4">▶ 完整视频</a> · <a href="https://x.com/davis7/status/2131482130106773628">原帖</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131478192741580800/vid/avc1/1920x1080/_TLF3cjm6c29-n6y.mp4"><img src="../../assets/previews/2131479019971555620.webp" width="100%" alt="猫把水杯推下桌"></a><br>
+<b>猫把水杯推下桌</b><br>
+<sub><a href="https://x.com/gabrielchua/status/2131479019971555620">@gabrielchua</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131478192741580800/vid/avc1/1920x1080/_TLF3cjm6c29-n6y.mp4">▶ 完整视频</a> · <a href="https://x.com/gabrielchua/status/2131479019971555620">原帖</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131620675576066048/vid/avc1/1080x1080/sQP92eNLq82TTcRC.mp4"><img src="../../assets/previews/2131620744589164579.webp" width="100%" alt="代码动画实验"></a><br>
+<b>代码动画实验</b><br>
+<sub><a href="https://x.com/NodCosmos/status/2131620744589164579">@NodCosmos</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131620675576066048/vid/avc1/1080x1080/sQP92eNLq82TTcRC.mp4">▶ 完整视频</a> · <a href="https://x.com/NodCosmos/status/2131620744589164579">原帖</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131496389792374784/vid/avc1/1080x1350/P0UR2mE3vKeGl-EW.mp4"><img src="../../assets/previews/2131496466455871739.webp" width="100%" alt="骑马的鹈鹕"></a><br>
+<b>骑马的鹈鹕</b><br>
+<sub><a href="https://x.com/AnikaCodes/status/2131496466455871739">@AnikaCodes</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131496389792374784/vid/avc1/1080x1350/P0UR2mE3vKeGl-EW.mp4">▶ 完整视频</a> · <a href="https://x.com/AnikaCodes/status/2131496466455871739">原帖</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131621040405307392/vid/avc1/1920x1080/lhHC41yMVRrH335i.mp4"><img src="../../assets/previews/2131621170365784209.webp" width="100%" alt="修好车再骑走的鹈鹕"></a><br>
+<b>修好车再骑走的鹈鹕</b><br>
+<sub><a href="https://x.com/Aarondzhh/status/2131621170365784209">@Aarondzhh</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131621040405307392/vid/avc1/1920x1080/lhHC41yMVRrH335i.mp4">▶ 完整视频</a> · <a href="https://x.com/Aarondzhh/status/2131621170365784209">原帖</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131605892646961153/vid/avc1/1920x1080/jURrhJEtk-hIiGvJ.mp4"><img src="../../assets/previews/2131606362400653697.webp" width="100%" alt="鹈鹕与自行车叠罗汉"></a><br>
+<b>鹈鹕与自行车叠罗汉</b><br>
+<sub><a href="https://x.com/orange_and_meow/status/2131606362400653697">@orange_and_meow</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131605892646961153/vid/avc1/1920x1080/jURrhJEtk-hIiGvJ.mp4">▶ 完整视频</a> · <a href="https://x.com/orange_and_meow/status/2131606362400653697">原帖</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131525413658902528/vid/avc1/1920x1080/5ZdxQ6pJC04BFR7c.mp4"><img src="../../assets/previews/2131556104899539152.webp" width="100%" alt="中国皮影戏里的机械鹈鹕"></a><br>
+<b>中国皮影戏里的机械鹈鹕</b><br>
+<sub><a href="https://x.com/laopai1990/status/2131556104899539152">@laopai1990</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131525413658902528/vid/avc1/1920x1080/5ZdxQ6pJC04BFR7c.mp4">▶ 完整视频</a> · <a href="https://x.com/laopai1990/status/2131556104899539152">原帖</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131618667297157120/vid/avc1/1920x1080/hgth0W0ucopkYYDb.mp4"><img src="../../assets/previews/2131619086690099485.webp" width="100%" alt="赛博飞龙升空"></a><br>
+<b>赛博飞龙升空</b><br>
+<sub><a href="https://x.com/johnAGI168/status/2131619086690099485">@johnAGI168</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131618667297157120/vid/avc1/1920x1080/hgth0W0ucopkYYDb.mp4">▶ 完整视频</a> · <a href="https://x.com/johnAGI168/status/2131619086690099485">原帖</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/ext_tw_video/2131538135628791808/pu/vid/avc1/1280x720/vZOm5Sx0X2KSA6JE.mp4"><img src="../../assets/previews/2131538304667615481.webp" width="100%" alt="为半分钟短片编写渲染器与配乐"></a><br>
+<b>为半分钟短片编写渲染器与配乐</b><br>
+<sub><a href="https://x.com/MichaelLoussin/status/2131538304667615481">@MichaelLoussin</a> · 2026-12-11</sub><br>
+<a href="https://video.twimg.com/ext_tw_video/2131538135628791808/pu/vid/avc1/1280x720/vZOm5Sx0X2KSA6JE.mp4">▶ 完整视频</a> · <a href="https://x.com/MichaelLoussin/status/2131538304667615481">原帖</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131607172253384704/vid/avc1/1920x864/Moq64pQce4h8GEl-.mp4"><img src="../../assets/previews/2131607983239098518.webp" width="100%" alt="C++ 渲染短片"></a><br>
+<b>C++ 渲染短片</b><br>
+<sub><a href="https://x.com/chaoyang735/status/2131607983239098518">@chaoyang735</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131607172253384704/vid/avc1/1920x864/Moq64pQce4h8GEl-.mp4">▶ 完整视频</a> · <a href="https://x.com/chaoyang735/status/2131607983239098518">原帖</a> · <code>C++</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131615227892400128/vid/avc1/1920x1080/hTwgQgKCeDJSxZ67.mp4"><img src="../../assets/previews/2131615851174412378.webp" width="100%" alt="两段航天纪录片风格实验"></a><br>
+<b>两段航天纪录片风格实验</b><br>
+<sub><a href="https://x.com/objboya/status/2131615851174412378">@objboya</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131615227892400128/vid/avc1/1920x1080/hTwgQgKCeDJSxZ67.mp4">▶ 完整视频</a> · <a href="https://x.com/objboya/status/2131615851174412378">原帖</a> · <code>Motion</code>
+<details><summary>📝 Prompt</summary>帮我生成两段30秒的关于Space X和中国航天的超级逼真的记录短片,不得剪辑往上的视频,自主生成</details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131615037252833280/vid/avc1/960x1200/8-IpTddr0NkNZnsL.mp4"><img src="../../assets/previews/2131615128097309179.webp" width="100%" alt="624 帧像素故事"></a><br>
+<b>624 帧像素故事</b><br>
+<sub><a href="https://x.com/golovko_art/status/2131615128097309179">@golovko_art</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131615037252833280/vid/avc1/960x1200/8-IpTddr0NkNZnsL.mp4">▶ 完整视频</a> · <a href="https://x.com/golovko_art/status/2131615128097309179">原帖</a> · <code>Python</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131587425504051200/vid/avc1/1920x1080/6o2WyRMtxRJKzX6K.mp4"><img src="../../assets/previews/2131588959511961852.webp" width="100%" alt="Enso 武士游戏片头"></a><br>
+<b>Enso 武士游戏片头</b><br>
+<sub><a href="https://x.com/mkabir_ai/status/2131588959511961852">@mkabir_ai</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131587425504051200/vid/avc1/1920x1080/6o2WyRMtxRJKzX6K.mp4">▶ 完整视频</a> · <a href="https://x.com/mkabir_ai/status/2131588959511961852">原帖</a> · <code>Motion</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131595349982920704/vid/avc1/1920x1080/WoB94j24eGNii_RO.mp4"><img src="../../assets/previews/2131595404336832797.webp" width="100%" alt="穿越人类历史的倒计时"></a><br>
+<b>穿越人类历史的倒计时</b><br>
+<sub><a href="https://x.com/kaikaiohwhy/status/2131595404336832797">@kaikaiohwhy</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131595349982920704/vid/avc1/1920x1080/WoB94j24eGNii_RO.mp4">▶ 完整视频</a> · <a href="https://x.com/kaikaiohwhy/status/2131595404336832797">原帖</a> · <code>Motion</code>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131578351370502145/vid/avc1/1920x1080/Q8yOafKShAVozPBi.mp4"><img src="../../assets/previews/2131578481414901892.webp" width="100%" alt="萤火虫的 24 秒故事"></a><br>
+<b>萤火虫的 24 秒故事</b><br>
+<sub><a href="https://x.com/limuvibecoding/status/2131578481414901892">@limuvibecoding</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131578351370502145/vid/avc1/1920x1080/Q8yOafKShAVozPBi.mp4">▶ 完整视频</a> · <a href="https://x.com/limuvibecoding/status/2131578481414901892">原帖</a> · <code>MiniMax+GPT</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131619655106318336/vid/avc1/1920x1080/qgNxj264Xd9FLHmT.mp4"><img src="../../assets/previews/2131620194858713222.webp" width="100%" alt="骑巨鸦飞越秋日峡谷"></a><br>
+<b>骑巨鸦飞越秋日峡谷</b><br>
+<sub><a href="https://x.com/HaileyAILabs/status/2131620194858713222">@HaileyAILabs</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131619655106318336/vid/avc1/1920x1080/qgNxj264Xd9FLHmT.mp4">▶ 完整视频</a> · <a href="https://x.com/HaileyAILabs/status/2131620194858713222">原帖</a> · <code>Code</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131551683373154304/vid/avc1/1920x800/rUpFEyLuV61Izm9u.mp4"><img src="../../assets/previews/2131551732341903463.webp" width="100%" alt="光粒子一镜到底"></a><br>
+<b>光粒子一镜到底</b><br>
+<sub><a href="https://x.com/edgarasben/status/2131551732341903463">@edgarasben</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131551683373154304/vid/avc1/1920x800/rUpFEyLuV61Izm9u.mp4">▶ 完整视频</a> · <a href="https://x.com/edgarasben/status/2131551732341903463">原帖</a> · <code>Code</code>
+</td>
+</tr>
+</table>
 
-[![结合音视频反馈反复调整的 3D 短片](../../assets/previews/2131468714155622405.gif)](https://x.com/pvncher/status/2131468714155622405)
-
-Fri Dec 11 19:18:36 +0000 2026
-
-### [早期概念演示，七帖系列第一段](https://x.com/davis7/status/2131482130106773628)
-
-davis7 · X
-
-[![早期概念演示，七帖系列第一段](../../assets/previews/2131482130106773628.gif)](https://x.com/davis7/status/2131482130106773628)
-
-Fri Dec 11 20:11:55 +0000 2026
+[← Awesome GPT-6.3 Astra](../../README.zh-CN.md#browse)

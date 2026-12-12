@@ -1,7 +1,34 @@
-# Tools & analysis · 1
+[← Awesome GPT-6.3 Astra](../../README.md#browse)
 
-[← Awesome GPT-6.3 Astra](../../README.md)
+# Tools & analysis · 6
 
-### [RallyReply · tennis trajectories with optional paid Astra API analysis](https://github.com/thehannahzhao/RallyReply)
+| Project | GitHub | Format |
+| :--- | :--- | :--- |
+| [RallyReply · tennis trajectories with optional paid Astra API analysis](https://github.com/thehannahzhao/RallyReply) | [thehannahzhao](https://github.com/thehannahzhao/RallyReply) | `API` |
+| [Spherical optics laboratory](https://github.com/SREERAJGUPTA/Light-Lab-4-Sphere) | [SREERAJGUPTA](https://github.com/SREERAJGUPTA/Light-Lab-4-Sphere) | `WebGL` |
+| [Glass refraction and total internal reflection](https://github.com/SREERAJGUPTA/Light_Refraction_Lab_2) | [SREERAJGUPTA](https://github.com/SREERAJGUPTA/Light_Refraction_Lab_2) | `Physics` |
 
-thehannahzhao · GitHub
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131562484897325056/vid/avc1/1920x1080/JUAb6fWjcB6iGD4r.mp4"><img src="../../assets/previews/2131562578136662109.webp" width="100%" alt="An immune cell engulfs a bacterium"></a><br>
+<b>An immune cell engulfs a bacterium</b><br>
+<sub><a href="https://x.com/UniverseIce/status/2131562578136662109">@UniverseIce</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131562484897325056/vid/avc1/1920x1080/JUAb6fWjcB6iGD4r.mp4">▶ Full video</a> · <a href="https://x.com/UniverseIce/status/2131562578136662109">Post</a> · <code>Biology</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131610260628488192/vid/avc1/1920x1080/qc30x_fbh1idcMR0.mp4"><img src="../../assets/previews/2131613919781527931.webp" width="100%" alt="Conway’s Game of Life"></a><br>
+<b>Conway’s Game of Life</b><br>
+<sub><a href="https://x.com/Evan_Oman/status/2131613919781527931">@Evan_Oman</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131610260628488192/vid/avc1/1920x1080/qc30x_fbh1idcMR0.mp4">▶ Full video</a> · <a href="https://x.com/Evan_Oman/status/2131613919781527931">Post</a> · <code>Simulation</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131572582583238656/vid/avc1/1920x1080/pU4zraY4KAtq6rEl.mp4"><img src="../../assets/previews/2131572876230918421.webp" width="100%" alt="Annotating a video from a single instruction"></a><br>
+<b>Annotating a video from a single instruction</b><br>
+<sub><a href="https://x.com/Oceanswave/status/2131572876230918421">@Oceanswave</a> · 2026-12-12</sub><br>
+<a href="https://video.twimg.com/amplify_video/2131572582583238656/vid/avc1/1920x1080/pU4zraY4KAtq6rEl.mp4">▶ Full video</a> · <a href="https://x.com/Oceanswave/status/2131572876230918421">Post</a> · <code>Video</code>
+</td>
+</tr>
+</table>
+
+[← Awesome GPT-6.3 Astra](../../README.md#browse)
