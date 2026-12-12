@@ -1,0 +1,179 @@
+[
+  {
+    "category": "worlds",
+    "title": [
+      "Sutro Baths in Blender",
+      "用历史图纸与老照片重建苏特罗浴场",
+      "古写真から蘇るスートロ浴場",
+      "옛 사진으로 복원한 수트로 목욕탕",
+      "Baños Sutro a partir de fotos históricas"
+    ],
+    "author": "sharifshameem",
+    "url": "https://x.com/sharifshameem/status/2131470229683548483",
+    "preview": "assets/previews/2131470229683548483.gif",
+    "posted": "Fri Dec 11 19:24:38 +0000 2026",
+    "observed": "2026-12-12T07:20:14.390157+00:00",
+    "snapshot": {
+      "views": 1336064,
+      "likes": 10755,
+      "retweets": 763,
+      "replies": 442
+    }
+  },
+  {
+    "category": "worlds",
+    "title": [
+      "London’s Crystal Palace in Blender",
+      "伦敦水晶宫的 Blender 重建与运镜",
+      "Blenderで再現した水晶宮",
+      "Blender로 복원한 수정궁",
+      "El Palacio de Cristal en Blender"
+    ],
+    "author": "Dimillian",
+    "url": "https://x.com/Dimillian/status/2131468152685121921",
+    "preview": "assets/previews/2131468152685121921.gif",
+    "posted": "Fri Dec 11 19:16:23 +0000 2026",
+    "observed": "2026-12-12T07:20:14.627171+00:00",
+    "snapshot": {
+      "views": 527728,
+      "likes": 5464,
+      "retweets": 377,
+      "replies": 189
+    }
+  },
+  {
+    "category": "worlds",
+    "title": [
+      "Procedural Ferrari F355 with a detailed cabin",
+      "程序化建模的法拉利 F355，可查看座舱与切换车漆",
+      "車内も見られるフェラーリ F355",
+      "실내까지 구현한 페라리 F355",
+      "Ferrari F355 con interior y pintura configurable"
+    ],
+    "author": "irfandemir00",
+    "url": "https://github.com/irfandemir00/ferrari-f355-spider"
+  },
+  {
+    "category": "play",
+    "title": [
+      "Model railway simulator in a garage",
+      "车库里的模型火车模拟器",
+      "ガレージの鉄道模型シミュレーター",
+      "차고 속 모형 철도 시뮬레이터",
+      "Simulador de trenes en un garaje"
+    ],
+    "author": "MatthewBerman",
+    "url": "https://x.com/MatthewBerman/status/2131479836329963803",
+    "preview": "assets/previews/2131479836329963803.gif",
+    "posted": "Fri Dec 11 20:02:48 +0000 2026",
+    "observed": "2026-12-12T07:20:14.364703+00:00",
+    "snapshot": {
+      "views": 42353,
+      "likes": 965,
+      "retweets": 50,
+      "replies": 52
+    }
+  },
+  {
+    "category": "play",
+    "title": [
+      "Splash Dash · race 12 computer riders in Three.js",
+      "水滑道竞速，与 12 名电脑对手同场比赛",
+      "12人のCPUと競うウォータースライダー",
+      "컴퓨터 선수 12명과 즐기는 워터슬라이드",
+      "Carrera acuática contra 12 rivales virtuales"
+    ],
+    "author": "KJLKurt",
+    "url": "https://github.com/KJLKurt/waterslidegpt-6.3-astra"
+  },
+  {
+    "category": "film",
+    "title": [
+      "A 3D short developed through repeated audiovisual review",
+      "结合音视频反馈反复调整的 3D 短片",
+      "映像と音を見直して磨いた3D短編",
+      "영상과 소리로 다듬은 3D 단편",
+      "Corto 3D con revisiones de imagen y sonido"
+    ],
+    "author": "pvncher",
+    "url": "https://x.com/pvncher/status/2131468714155622405",
+    "preview": "assets/previews/2131468714155622405.gif",
+    "posted": "Fri Dec 11 19:18:36 +0000 2026",
+    "observed": "2026-12-12T07:20:14.866472+00:00",
+    "snapshot": {
+      "views": 40837,
+      "likes": 508,
+      "retweets": 40,
+      "replies": 31
+    }
+  },
+  {
+    "category": "film",
+    "title": [
+      "Early concept · first clip in a seven-part thread",
+      "早期概念演示，七帖系列第一段",
+      "初期コンセプト映像・全7回の第1回",
+      "초기 콘셉트 영상 7편 중 첫 편",
+      "Primer concepto de una serie de siete"
+    ],
+    "author": "davis7",
+    "url": "https://x.com/davis7/status/2131482130106773628",
+    "preview": "assets/previews/2131482130106773628.gif",
+    "posted": "Fri Dec 11 20:11:55 +0000 2026",
+    "observed": "2026-12-12T07:20:14.334676+00:00",
+    "snapshot": {
+      "views": 942784,
+      "likes": 4654,
+      "retweets": 320,
+      "replies": 213
+    }
+  },
+  {
+    "category": "web",
+    "title": [
+      "100 HTML experiments with paired text prompts",
+      "100 个 HTML 实验，逐例配有提示词文件",
+      "プロンプト付きHTML実験100選",
+      "프롬프트가 있는 HTML 실험 100개",
+      "100 experimentos HTML con sus instrucciones"
+    ],
+    "author": "MiaAI-Lab",
+    "url": "https://github.com/MiaAI-Lab/GPT-6.3-Astra-100-HTML-Files"
+  },
+  {
+    "category": "web",
+    "title": [
+      "A browser slide deck introducing Astra",
+      "介绍 Astra 的网页幻灯片",
+      "Astraを紹介するウェブスライド",
+      "Astra 소개 웹 슬라이드",
+      "Presentación web sobre Astra"
+    ],
+    "author": "prixgigdev3",
+    "url": "https://github.com/prixgigdev3/gpt-6-3-astra"
+  },
+  {
+    "category": "music",
+    "title": [
+      "Incision · prepared piano, electronics and an interactive score",
+      "冰下有钟 II · 切口，预置钢琴、电子声部与交互乐谱",
+      "切口・プリペアドピアノと電子音の図形楽譜",
+      "절개 · 프리페어드 피아노와 전자음의 인터랙티브 악보",
+      "Incisión · piano preparado y partitura interactiva"
+    ],
+    "author": "topoftree",
+    "url": "https://github.com/topoftree/gpt-contemporary-classical-"
+  },
+  {
+    "category": "tools",
+    "title": [
+      "RallyReply · tennis trajectories with optional paid Astra API analysis",
+      "网球轨迹与落点回放，可手动标注或调用付费 Astra API",
+      "テニス軌跡の再生と任意の有料Astra API解析",
+      "테니스 궤적 재생과 선택형 유료 Astra API 분석",
+      "Trayectorias de tenis con análisis opcional de pago por API"
+    ],
+    "author": "thehannahzhao",
+    "url": "https://github.com/thehannahzhao/RallyReply"
+  }
+]

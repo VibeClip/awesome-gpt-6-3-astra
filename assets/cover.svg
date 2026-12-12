@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+<rect width="1200" height="300" fill="#10142b"/>
+<g fill="none" stroke="#7eeed8" stroke-width="2" transform="translate(952 150) rotate(-28)">
+<ellipse rx="235" ry="58"/><ellipse rx="218" ry="80"/><ellipse rx="195" ry="103"/><ellipse rx="164" ry="129"/><circle r="142"/><ellipse rx="110" ry="167"/><ellipse rx="80" ry="188"/><ellipse rx="51" ry="208"/>
+<circle cx="195" r="14" fill="#ffaf57" stroke="none"/></g>
+<g font-family="Helvetica,Arial,sans-serif"><text x="66" y="79" fill="#7eeed8" font-size="22" letter-spacing="7">AWESOME / FIELD NOTES</text><text x="60" y="182" fill="#fff" font-size="88" font-weight="bold">GPT-6.3 Astra</text><text x="66" y="245" fill="#ffbc79" font-size="24">Interactive worlds, creative code &amp; experiments</text></g></svg>
